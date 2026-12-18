@@ -1,5 +1,6 @@
 import os
 import re
+import time
 import pickle
 import pandas as pd
 import numpy as np
@@ -9,7 +10,8 @@ from google.genai import types
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
-MODEL_ID = "gemini-3.5-flash-lite"
+MODEL_UTAMA = "gemini-3.5-flash-lite"
+MODEL_CADANGAN = "gemini-3.5-flash"
 DIR_OUTPUT = Path("output_stuntingguard")
 DIR_DOCS = Path("docs")
 DIR_INDEX = Path(".rag_index")
@@ -73,17 +75,12 @@ class StuntingGuardRAG:
         log_data_dipakai = []
         log_sumber_pdf = []
 
-        # --- DEFINISI TOOLS UNTUK GEMINI ---
         def jalankan_query_data(ekspresi_pandas: str) -> str:
             """
             Menjalankan ekspresi Python/Pandas read-only pada DataFrame `df` untuk menjawab pertanyaan analitis,
             sorting (tertinggi/terendah), filtering provinsi/kategori, atau agregasi (mean, count, groupby).
             Kolom tersedia di `df`: peringkat, kabkota, provinsi, skor_prioritas, kategori, pred_stunting,
             faktor_1, rekomendasi, dan indikator wilayah lainnya.
-            Contoh ekspresi valid:
-            - df.sort_values('skor_prioritas', ascending=True).head(5)[['peringkat','kabkota','provinsi','skor_prioritas','pred_stunting']]
-            - df[df['provinsi'].str.contains('Jawa Timur', case=False, na=False)].sort_values('peringkat').head(10)
-            - df.groupby('provinsi')['pred_stunting'].mean().sort_values(ascending=False).head(10)
             """
             kata_terlarang = ["import", "open(", "exec", "eval", "os.", "sys.", "subprocess", "__", "to_csv", "drop(", "del "]
             if any(k in ekspresi_pandas for k in kata_terlarang):
@@ -126,11 +123,9 @@ Anda adalah **StuntingGuard AI**, asisten analisis kebijakan dan kesehatan masya
 ATURAN KERJA:
 1. SELALU gunakan tool `jalankan_query_data` untuk mengambil fakta angka, peringkat tertinggi/terendah, perbandingan provinsi, atau rata-rata dari DataFrame `df`. Jangan pernah menebak angka!
 2. Gunakan tool `cari_dokumen_pedoman` apabila pertanyaan menyangkut intervensi medis, gizi, standar antropometri, regulasi/Perpres, atau tata laksana stunting.
-3. Anda boleh memanggil kedua tool secara bersamaan atau berurutan jika pertanyaan menggabungkan data wilayah dan rekomendasi intervensi.
-4. Sajikan jawaban dalam bahasa Indonesia yang terstruktur, jelas, menggunakan poin/tabel ringkas bila perlu, dan selalu sertakan catatan kaki singkat bahwa angka skor/prediksi berasal dari data simulasi eksperimen.
+3. Sajikan jawaban dalam bahasa Indonesia yang terstruktur, jelas, dan selalu sertakan catatan kaki singkat bahwa angka skor/prediksi berasal dari data simulasi eksperimen.
 """
 
-        # Susun konteks riwayat percakapan (maksimal 6 pesan terakhir agar hemat token)
         konten_percakapan = []
         if riwayat_chat:
             for msg in riwayat_chat[-6:]:
@@ -142,15 +137,33 @@ ATURAN KERJA:
             types.Content(role="user", parts=[types.Part.from_text(text=pertanyaan)])
         )
 
-        resp = self.client.models.generate_content(
-            model=MODEL_ID,
-            contents=konten_percakapan,
-            config=types.GenerateContentConfig(
-                system_instruction=instruksi_sistem,
-                tools=[jalankan_query_data, cari_dokumen_pedoman],
-                temperature=0.2,
-            ),
-        )
+        # Coba hingga 3 kali (otomatis pindah ke model cadangan jika server utama padat/503)
+        daftar_model = [MODEL_UTAMA, MODEL_CADANGAN, MODEL_UTAMA]
+        error_terakhir = None
+        resp = None
+
+        for percobaan, nama_model in enumerate(daftar_model):
+            try:
+                resp = self.client.models.generate_content(
+                    model=nama_model,
+                    contents=konten_percakapan,
+                    config=types.GenerateContentConfig(
+                        system_instruction=instruksi_sistem,
+                        tools=[jalankan_query_data, cari_dokumen_pedoman],
+                        temperature=0.2,
+                    ),
+                )
+                break
+            except Exception as e:
+                error_terakhir = e
+                time.sleep(2 * (percobaan + 1))
+
+        if resp is None:
+            return {
+                "jawaban": f"⚠️ Server AI Google sedang mengalami kepadatan sementara. Silakan klik ulang pertanyaan Anda dalam beberapa detik. *(Detail teknis: {error_terakhir})*",
+                "data_wilayah": pd.DataFrame(),
+                "sumber_dokumen": []
+            }
 
         df_gabungan = pd.concat(log_data_dipakai, ignore_index=True) if log_data_dipakai else pd.DataFrame()
         return {
