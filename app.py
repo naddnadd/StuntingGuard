@@ -90,25 +90,65 @@ with tab3:
             st.image("output_stuntingguard/peta_proyeksi_stunting.png", caption="Proyeksi Prevalensi Stunting 2025")
 
 with tab4:
-    st.subheader("Tanya Jawab Risiko Wilayah & Pedoman Stunting")
+    st.subheader("🤖 Asisten Analitik & Pedoman StuntingGuard")
     rag_engine, rag_error = muat_rag()
+
     if rag_error:
         st.error(f"Mesin RAG belum siap: {rag_error}")
-        st.info("Atur `GEMINI_API_KEY` di terminal sebelum menjalankan `streamlit run app.py`.")
+        st.info("Pastikan `GEMINI_API_KEY` sudah diatur di Secrets/Environment.")
     else:
-        pertanyaan = st.text_input(
-            "Masukkan pertanyaan:",
-            placeholder="Contoh: Apa rekomendasi tata laksana stunting menurut PNPK dan bagaimana profil risiko wilayah prioritas tertinggi?"
-        )
-        if st.button("Tanyakan"):
-            if not pertanyaan.strip():
-                st.warning("Silakan ketik pertanyaan terlebih dahulu.")
-            else:
-                with st.spinner("Menganalisis data wilayah dan dokumen pedoman PDF..."):
-                    hasil = rag_engine.tanya(pertanyaan)
-                    st.markdown("### Jawaban Analisis")
+        if "chat_history" not in st.session_state:
+            st.session_state.chat_history = []
+
+        # Tombol pertanyaan cepat sebagai inspirasi
+        st.caption("Contoh pertanyaan analitis:")
+        col_q1, col_q2, col_q3 = st.columns(3)
+        contoh_tanya = None
+        if col_q1.button("📉 5 Wilayah Risiko Terendah"):
+            contoh_tanya = "Sebutkan 5 kabupaten/kota dengan tingkat risiko dan skor prioritas stunting paling rendah beserta provinsinya."
+        if col_q2.button("📊 Rata-rata Stunting per Provinsi"):
+            contoh_tanya = "Provinsi mana saja yang memiliki rata-rata prediksi stunting tertinggi? Tampilkan 5 teratas."
+        if col_q3.button("🩺 Tata Laksana Gizi (PNPK)"):
+            contoh_tanya = "Apa rekomendasi tata laksana medis dan gizi untuk balita stunting menurut pedoman PNPK?"
+
+        # Tampilkan riwayat percakapan
+        for msg in st.session_state.chat_history:
+            with st.chat_message(msg["role"]):
+                st.markdown(msg["content"])
+                if msg.get("data") is not None and not msg["data"].empty:
+                    with st.expander("Lihat Data Wilayah yang Dianalisis"):
+                        st.dataframe(msg["data"], use_container_width=True)
+                if msg.get("sumber"):
+                    st.caption(f"📚 Referensi PDF: {', '.join(msg['sumber'])}")
+
+        # Input chat dari user
+        input_user = st.chat_input("Tanyakan apa saja tentang data wilayah, perbandingan provinsi, atau pedoman stunting...")
+        pertanyaan_aktif = contoh_tanya or input_user
+
+        if pertanyaan_aktif:
+            st.session_state.chat_history.append({"role": "user", "content": pertanyaan_aktif})
+            with st.chat_message("user"):
+                st.markdown(pertanyaan_aktif)
+
+            with st.chat_message("assistant"):
+                with st.spinner("Menganalisis dataset dan dokumen pedoman..."):
+                    hasil = rag_engine.tanya(pertanyaan_aktif, st.session_state.chat_history[:-1])
                     st.markdown(hasil["jawaban"])
-                    with st.expander("Lihat Data Wilayah & Referensi PDF yang Digunakan"):
-                        st.dataframe(hasil["data_wilayah"], use_container_width=True)
-                        if hasil["sumber_dokumen"]:
-                            st.write("**Dokumen dirujuk:**", ", ".join(set(hasil["sumber_dokumen"])))
+                    if not hasil["data_wilayah"].empty:
+                        with st.expander("Lihat Data Wilayah yang Dianalisis"):
+                            st.dataframe(hasil["data_wilayah"], use_container_width=True)
+                    if hasil["sumber_dokumen"]:
+                        st.caption(f"📚 Referensi PDF: {', '.join(hasil['sumber_dokumen'])}")
+
+            st.session_state.chat_history.append({
+                "role": "assistant",
+                "content": hasil["jawaban"],
+                "data": hasil["data_wilayah"],
+                "sumber": hasil["sumber_dokumen"]
+            })
+
+        if st.session_state.chat_history:
+            if st.button("🗑️ Hapus Riwayat Chat"):
+                st.session_state.chat_history = []
+                st.rerun()
+
