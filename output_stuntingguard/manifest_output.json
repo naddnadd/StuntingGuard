@@ -1,0 +1,100 @@
+{
+  "proyek": "StuntingGuard",
+  "dibuat": "2026-12-18T10:55:36",
+  "label_tampilan": "DATA SIMULASI",
+  "status_data": "Hasil eksperimen pada data simulasi; bukan kondisi aktual",
+  "catatan_proyeksi": "Simulasi proyeksi untuk membandingkan peringkat relatif antar wilayah; bukan prediksi akurat (tren bergeser, validasi terbatas)",
+  "catatan_rekomendasi": "Rekomendasi berbasis aturan dari data simulasi; bukan keputusan klinis atau program",
+  "tingkat_analisis": "kabupaten/kota",
+  "periode_data": [
+    {
+      "komponen": "Model B: latih",
+      "sumber": "kesehatan kab/kota",
+      "tahun data": "fitur dan target 2015-2021",
+      "dipakai di": "ML"
+    },
+    {
+      "komponen": "Model B: uji (backtest)",
+      "sumber": "kesehatan kab/kota",
+      "tahun data": "fitur 2021, target 2023",
+      "dipakai di": "ML"
+    },
+    {
+      "komponen": "Model B: simulasi proyeksi",
+      "sumber": "kesehatan kab/kota",
+      "tahun data": "fitur 2023 -> target 2025 (tanpa SIGA/BPS)",
+      "dipakai di": "ML"
+    },
+    {
+      "komponen": "AHP: indikator kab/kota",
+      "sumber": "kesehatan kab/kota",
+      "tahun data": "2023 (data terbaru yang tersedia)",
+      "dipakai di": "AHP, peta"
+    },
+    {
+      "komponen": "AHP: indikator provinsi",
+      "sumber": "SIGA BKKBN",
+      "tahun data": "2025 (tersedia 2022-2025)",
+      "dipakai di": "AHP, peta"
+    },
+    {
+      "komponen": "AHP: indikator provinsi",
+      "sumber": "BPS",
+      "tahun data": "2025 (tersedia 2021-2025)",
+      "dipakai di": "AHP, peta"
+    },
+    {
+      "komponen": "AHP: beban stunting",
+      "sumber": "simulasi proyeksi model B",
+      "tahun data": "2025",
+      "dipakai di": "AHP, peta"
+    }
+  ],
+  "model_proyeksi": "Ridge",
+  "tahun_simulasi_proyeksi": 2025,
+  "berkas": [
+    "aturan_who_vs_ml.png",
+    "aturan_who_vs_ml_holdout.csv",
+    "bobot_ahp.csv",
+    "bps_bersih.csv",
+    "dataset_pasangan_kabupaten.csv",
+    "diagnostik_overfit_balita.csv",
+    "diagnostik_overfit_kabupaten.csv",
+    "feature_importance_kabupaten.csv",
+    "grafik_importance_top20_kabupaten.png",
+    "grafik_mae_model_kabupaten.png",
+    "grafik_pembanding_model_balita.png",
+    "importance_balita.csv",
+    "importance_impurity_rf_kabupaten.csv",
+    "kabkota_prioritas.geojson",
+    "klasifikasi_ambang_kabupaten.csv",
+    "metrik_biner_balita.csv",
+    "metrik_per_kelas_balita.csv",
+    "perbandingan_model_balita.csv",
+    "perbandingan_model_kabupaten_dengan_lag.csv",
+    "perbandingan_model_kabupaten_tanpa_lag.csv",
+    "peta_lisa.png",
+    "peta_prioritas.png",
+    "peta_proyeksi_stunting.png",
+    "prediksi_backtest_2023.csv",
+    "prioritas_kabupaten.csv",
+    "prioritas_spasial.csv",
+    "provenance_tahun.csv",
+    "proyeksi_stunting_2025.csv",
+    "shap_beeswarm.png",
+    "shap_global.png",
+    "shap_global_kabupaten.csv",
+    "shap_per_kabupaten.csv",
+    "siga_bersih.csv",
+    "tuning_balita.csv",
+    "tuning_kabupaten.csv",
+    "uji_silang_bps_vs_stunting.csv"
+  ],
+  "berkas_lapangan_eksternal": [
+    "aturan_who_lapangan.csv",
+    "dilatih_ulang_lapangan.csv",
+    "ringkasan_data_lapangan.json",
+    "uji_eksternal_simulasi_ke_lapangan.csv"
+  ],
+  "catatan_lapangan": "Berkas di lapangan_eksternal/ adalah evaluasi pada data lapangan (Overall Data.xlsx), bukan data simulasi; label DATA SIMULASI tidak berlaku untuknya."
+}

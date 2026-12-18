@@ -1,0 +1,13 @@
+,tipe,missing,missing_%,n_unik
+miskin_prov,float64,0,0.0,133
+undernourish,float64,12,6.32,169
+air_layak,float64,12,6.32,169
+lama_sekolah,float64,0,0.0,152
+ikp,float64,0,0.0,171
+pengeluaran_makanan,float64,12,6.32,178
+pdrb_prov,float64,8,4.21,182
+ipm,float64,0,0.0,177
+listrik,float64,12,6.32,103
+aps_16_18,float64,0,0.0,170
+provinsi_key,object,0,0.0,38
+tahun,int64,0,0.0,5

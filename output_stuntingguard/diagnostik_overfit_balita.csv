@@ -1,0 +1,7 @@
+model,f1_latih,f1_cv10,f1_uji,gap_latih_uji,gap_cv_uji,std_cv,uji_dalam_2sd_cv,tingkat_gap,status_data
+Logistic Regression,0.91,0.9023,0.9039,0.0061,-0.0016,0.0066,ya,kecil,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+KNN,1.0,0.9863,0.9861,0.0139,0.0002,0.0028,ya,kecil,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Random Forest,1.0,0.9816,0.9818,0.0182,-0.0002,0.0041,ya,kecil,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+XGBoost,0.9984,0.9831,0.9831,0.0153,0.0,0.0033,ya,kecil,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+MLP,0.9786,0.9786,0.9788,-0.0002,-0.0002,0.0032,ya,kecil,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Stacking,1.0,,0.9888,0.0112,,,-,kecil,Hasil eksperimen pada data simulasi; bukan kondisi aktual

@@ -1,0 +1,13 @@
+bagian,temuan,tindakan
+balita,missing value = 0; nilai tidak valid = 0 baris,tidak ada imputasi; nilai tak valid (bila ada) dibuang
+balita,"duplikat persis 81,574 dari 120,999 baris (67.4%)",dibuang SEBELUM split (prepare_balita) agar baris identik tidak masuk latih dan uji sekaligus
+balita,"label bertentangan pada 0 kombinasi (umur, jk, tinggi)",dipantau; tidak ada penghapusan otomatis
+balita,outlier tinggi (IQR per umur-jk) 0 baris (0.00%); 0% di kelas ujung,DIPERTAHANKAN: kasus ekstrem adalah target deteksi; tidak ada winsorizing pada data balita
+balita,umur-tinggi berkorelasi kuat (Spearman 0.88); label turunan dari tinggi,"fitur turunan `tb_selisih_median` (median dari data latih saja, di dalam pipeline); hasil akurasi dibaca sebagai replikasi aturan"
+kabupaten,"missing value = 0; duplikat (wilayah, tahun) = 0; wilayah tidak lengkap = 0",tidak perlu imputasi atau dedup; kunci `kab | provinsi` sudah dipakai karena nama kab/kota bisa kembar
+kabupaten,persen di luar 0-100: 0 sel; negatif: 0 sel; kolom konstan: 0,tidak ada koreksi nilai
+kabupaten,"outlier IQR per tahun: 1664 sel; ekstrem (3 IQR): 25; kolom miring |skew|>1: alkohol, kepadatan, miskin","DITANDAI, tidak dibuang (wilayah ekstrem umumnya nyata, mis. kota besar atau wilayah terpencil; periksa daftar wilayah di atas). Model pohon tahan outlier; Ridge/KNN/MLP memakai StandardScaler; AHP memakai winsorizing p1-p99. Opsi bila model linear dipakai serius: log1p pada kolom miring"
+kabupaten,"30 pasangan prediktor |r| >= 0,8; VIF maks 46.5 (gizi_buruk); 12 fitur ber-VIF > 10","seluruh fitur dipertahankan: Random Forest/XGBoost tidak terganggu kolinearitas, dan Ridge memang meredamnya; importance antar fitur berkorelasi dibaca per kelompok (sudah ada di interpretasi B), bukan per fitur"
+kabupaten,"indikator paling berkorelasi dengan stunting: akb, gizi_buruk, anemia (|rho| 0.94 s.d. 0.93)","indikator hasil (gizi buruk, AKB, BBLR) cenderung dominan; karena itu ada skenario tanpa `stunting_t` dan AHP memakai determinan yang bisa diintervensi"
+SIGA,"missing = 0 sel; outlier IQR per tahun = 50 sel; pasangan |r| >= 0,8 = 2; VIF maks 38.9 (pct_berisiko)","tidak ada sel kosong, tidak perlu imputasi; outlier dipertahankan dan ditangani winsorizing p1-p99 di AHP; kolinearitas tidak berdampak karena SIGA/BPS bukan fitur model B"
+BPS,"missing = 56 sel; outlier IQR per tahun = 152 sel; pasangan |r| >= 0,8 = 0; VIF maks 6.7 (ipm)",sel kosong tidak diimputasi (provinsi pemekaran Papua belum punya data; AHP memakai tahun terbaru yang lengkap); outlier dipertahankan dan ditangani winsorizing p1-p99 di AHP; kolinearitas tidak berdampak karena SIGA/BPS bukan fitur model B

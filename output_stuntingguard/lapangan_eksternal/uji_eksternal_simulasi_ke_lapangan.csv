@@ -1,0 +1,7 @@
+,prevalensi_aktual,accuracy,sensitivity,specificity,ppv,npv,kappa,auc,macroF1_4kelas,status_data
+Logistic Regression,0.4043,0.9162,0.8358,0.9708,0.9511,0.897,0.8226,0.9756,0.7833,"Data lapangan (Overall Data.xlsx); evaluasi eksternal, bukan data simulasi"
+KNN,0.4043,0.9502,0.882,0.9964,0.994,0.9256,0.8946,0.9444,0.8466,"Data lapangan (Overall Data.xlsx); evaluasi eksternal, bukan data simulasi"
+Random Forest,0.4043,0.9485,0.88,0.9949,0.9916,0.9244,0.8911,0.9799,0.846,"Data lapangan (Overall Data.xlsx); evaluasi eksternal, bukan data simulasi"
+XGBoost,0.4043,0.9493,0.8827,0.9944,0.9908,0.9259,0.8928,0.9877,0.8465,"Data lapangan (Overall Data.xlsx); evaluasi eksternal, bukan data simulasi"
+MLP,0.4043,0.9515,0.8925,0.9915,0.9862,0.9315,0.8978,0.9915,0.8395,"Data lapangan (Overall Data.xlsx); evaluasi eksternal, bukan data simulasi"
+Stacking,0.4043,0.9504,0.8838,0.9956,0.9926,0.9266,0.8951,0.9911,0.8463,"Data lapangan (Overall Data.xlsx); evaluasi eksternal, bukan data simulasi"

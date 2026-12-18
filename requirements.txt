@@ -1,8 +1,3 @@
-# Environment untuk code utama.ipynb.
-# Teruji: Python 3.10 (menghasilkan output notebook) dan Python 3.13 (semua paket terpasang;
-# uji AUC XGBoost, SHAP TreeExplainer, dan sel A3 berjalan).
-# Dua versi yang menentukan hasil: xgboost 2.x (SHAP error di xgboost 3.x) dan scikit-learn 1.5.2
-# (AUC XGBoost menjadi NaN di scikit-learn 1.7).
 numpy==2.2.6
 pandas==2.3.3
 scipy==1.15.3
@@ -11,11 +6,12 @@ xgboost==2.1.1
 shap==0.49.1
 matplotlib==3.10.9
 geopandas==1.1.4
-openpyxl==3.1.5      
-ipykernel            
+openpyxl==3.1.5
+ipykernel
 
-pymupdf               
-chromadb              
-sentence-transformers 
+pymupdf
+# chromadb
+# sentence-transformers
 huggingface_hub
-google-genai          
+google-genai
+streamlit

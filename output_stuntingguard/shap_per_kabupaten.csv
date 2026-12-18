@@ -1,0 +1,515 @@
+id_wilayah,pendorong_utama_shap,status_data
+Kabupaten Aceh Barat | Aceh,hipertensi (+0.62) | anc_k1 (+0.29) | bblr (+0.16),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Aceh Barat Daya | Aceh,kepadatan (+0.28) | hipertensi (+0.21) | anc_k1 (+0.19),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Aceh Besar | Aceh,anc_k1 (+0.36) | kepadatan (+0.27) | bblr (+0.21),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Aceh Jaya | Aceh,hipertensi (+0.67) | anc_k1 (+0.36) | bblr (+0.24),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Aceh Selatan | Aceh,anc_k1 (+0.41) | hipertensi (+0.33) | k4 (+0.15),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Aceh Singkil | Aceh,anc_k1 (+0.37) | hipertensi (+0.31) | kepadatan (+0.26),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Aceh Tamiang | Aceh,anc_k1 (+0.42) | alkohol (+0.36) | hipertensi (+0.29),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Aceh Tengah | Aceh,anc_k1 (+0.44) | obesitas (+0.22) | hipertensi (+0.19),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Aceh Tenggara | Aceh,alkohol (+0.44) | anc_k1 (+0.41) | hipertensi (+0.23),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Aceh Timur | Aceh,hipertensi (+0.57) | anc_k1 (+0.30) | kepadatan (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Aceh Utara | Aceh,hipertensi (+0.63) | anc_k1 (+0.42) | alkohol (+0.27),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bener Meriah | Aceh,hipertensi (+0.60) | anc_k1 (+0.38) | kepadatan (+0.27),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bireuen | Aceh,anc_k1 (+0.38) | hipertensi (+0.28) | kepadatan (+0.27),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Gayo Lues | Aceh,hipertensi (+0.63) | anc_k1 (+0.29) | kepadatan (+0.15),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Nagan Raya | Aceh,anc_k1 (+0.37) | hipertensi (+0.29) | kepadatan (+0.27),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pidie | Aceh,hipertensi (+0.51) | anemia (+0.33) | anc_k1 (+0.32),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pidie Jaya | Aceh,anc_k1 (+0.48) | kepadatan (+0.26) | hipertensi (+0.22),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Simeulue | Aceh,hipertensi (+0.63) | anc_k1 (+0.37) | kepadatan (+0.17),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Banda Aceh | Aceh,obesitas (+0.52) | kb_aktif (+0.28) | faskes_rs (+0.24),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Langsa | Aceh,obesitas (+0.55) | hipertensi (+0.32) | kb_aktif (+0.30),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Lhokseumawe | Aceh,obesitas (+0.22) | anc_k1 (+0.21) | faskes_rs (+0.19),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Sabang | Aceh,obesitas (+0.21) | anc_k1 (+0.18) | kb_aktif (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Subulussalam | Aceh,kb_aktif (+0.58) | obesitas (+0.48) | bed_rs (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Asahan | Sumatera Utara,anc_k1 (+0.38) | kepadatan (+0.26) | persalinan_nakes (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Batu Bara | Sumatera Utara,gizi_buruk (+0.43) | anc_k1 (+0.37) | hipertensi (+0.29),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Dairi | Sumatera Utara,gizi_buruk (+0.39) | anc_k1 (+0.32) | hipertensi (+0.30),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Deli Serdang | Sumatera Utara,anc_k1 (+0.42) | gizi_buruk (+0.41) | hipertensi (+0.31),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Humbang Hasundutan | Sumatera Utara,gizi_buruk (+0.58) | hipertensi (+0.32) | anc_k1 (+0.26),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Karo | Sumatera Utara,gizi_buruk (+0.58) | anc_k1 (+0.37) | hipertensi (+0.25),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Labuhanbatu | Sumatera Utara,gizi_buruk (+0.40) | anc_k1 (+0.35) | kepadatan (+0.25),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Labuhanbatu Selatan | Sumatera Utara,gizi_buruk (+0.43) | anc_k1 (+0.41) | hipertensi (+0.21),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Labuhanbatu Utara | Sumatera Utara,gizi_buruk (+0.42) | anc_k1 (+0.26) | nikah_dini (+0.09),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Langkat | Sumatera Utara,anc_k1 (+0.36) | gizi_buruk (+0.28) | kepadatan (+0.27),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Mandailing Natal | Sumatera Utara,gizi_buruk (+0.58) | hipertensi (+0.33) | anc_k1 (+0.26),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Nias | Sumatera Utara,anc_k1 (+0.14) | persalinan_nakes (+0.10) | gap (+0.08),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Nias Barat | Sumatera Utara,gizi_buruk (+0.68) | anc_k1 (+0.28) | hipertensi (+0.27),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Nias Selatan | Sumatera Utara,gizi_buruk (+0.41) | anc_k1 (+0.36) | alkohol (+0.32),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Nias Utara | Sumatera Utara,gizi_buruk (+0.38) | anc_k1 (+0.29) | hipertensi (+0.24),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Padang Lawas | Sumatera Utara,gizi_buruk (+0.35) | anc_k1 (+0.33) | kepadatan (+0.27),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Padang Lawas Utara | Sumatera Utara,gizi_buruk (+0.42) | anc_k1 (+0.36) | kepadatan (+0.23),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pakpak Bharat | Sumatera Utara,kepadatan (+0.31) | anc_k1 (+0.10) | nikah_dini (+0.09),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Samosir | Sumatera Utara,gizi_buruk (+0.40) | anc_k1 (+0.34) | nikah_dini (+0.09),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Serdang Bedagai | Sumatera Utara,anc_k1 (+0.17) | k4 (+0.10) | persalinan_nakes (+0.09),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Simalungun | Sumatera Utara,anc_k1 (+0.43) | gizi_buruk (+0.30) | kepadatan (+0.29),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tapanuli Selatan | Sumatera Utara,gizi_buruk (+0.59) | hipertensi (+0.32) | anc_k1 (+0.26),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tapanuli Tengah | Sumatera Utara,gizi_buruk (+0.60) | hipertensi (+0.27) | anc_k1 (+0.26),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tapanuli Utara | Sumatera Utara,gizi_buruk (+0.56) | anc_k1 (+0.27) | hipertensi (+0.25),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Toba | Sumatera Utara,gizi_buruk (+0.59) | anc_k1 (+0.28) | hipertensi (+0.27),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Binjai | Sumatera Utara,obesitas (+0.18) | bed_rs (+0.10) | bpjs (+0.07),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Gunungsitoli | Sumatera Utara,nikah_dini (+0.11) | bed_rs (+0.09) | gap (+0.07),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Medan | Sumatera Utara,obesitas (+0.18) | bed_rs (+0.09) | bpjs (+0.08),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Padang Sidempuan | Sumatera Utara,obesitas (+0.25) | faskes_rs (+0.21) | gap (+0.07),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Pematangsiantar | Sumatera Utara,faskes_rs (+0.25) | gap (+0.07) | nikah_dini (+0.06),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Sibolga | Sumatera Utara,anc_k1 (+0.15) | bed_rs (+0.13) | bpjs (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Tanjungbalai | Sumatera Utara,faskes_rs (+0.24) | obesitas (+0.18) | bed_rs (+0.13),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Tebing Tinggi | Sumatera Utara,obesitas (+0.16) | bed_rs (+0.10) | nikah_dini (+0.09),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Agam | Sumatera Barat,anc_k1 (+0.32) | hipertensi (+0.31) | aki (+0.25),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Dharmasraya | Sumatera Barat,anc_k1 (+0.45) | obesitas (+0.18) | aki (+0.13),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kepulauan Mentawai | Sumatera Barat,anc_k1 (+0.40) | kepadatan (+0.25) | k4 (+0.09),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lima Puluh Kota | Sumatera Barat,anc_k1 (+0.39) | hipertensi (+0.26) | nikah_dini (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Padang Pariaman | Sumatera Barat,anc_k1 (+0.39) | hipertensi (+0.25) | aki (+0.14),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pasaman | Sumatera Barat,anc_k1 (+0.31) | hipertensi (+0.30) | nikah_dini (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pasaman Barat | Sumatera Barat,anc_k1 (+0.43) | hipertensi (+0.26) | aki (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pesisir Selatan | Sumatera Barat,anc_k1 (+0.19) | persalinan_nakes (+0.10) | nikah_dini (+0.09),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sijunjung | Sumatera Barat,anc_k1 (+0.41) | hipertensi (+0.29) | persalinan_nakes (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Solok | Sumatera Barat,anc_k1 (+0.44) | obesitas (+0.24) | kepadatan (+0.23),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Solok Selatan | Sumatera Barat,anc_k1 (+0.34) | kepadatan (+0.11) | nikah_dini (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tanah Datar | Sumatera Barat,anc_k1 (+0.45) | hipertensi (+0.25) | kepadatan (+0.15),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Bukittinggi | Sumatera Barat,faskes_rs (+0.21) | obesitas (+0.20) | pulau_Jawa (+0.06),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Padang | Sumatera Barat,obesitas (+0.24) | faskes_rs (+0.22) | anc_k1 (+0.18),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Padang Panjang | Sumatera Barat,faskes_rs (+0.26) | obesitas (+0.23) | anc_k1 (+0.21),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Pariaman | Sumatera Barat,obesitas (+0.45) | faskes_rs (+0.21) | bed_rs (+0.15),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Payakumbuh | Sumatera Barat,obesitas (+0.42) | kb_aktif (+0.14) | persalinan_nakes (+0.07),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Sawahlunto | Sumatera Barat,faskes_rs (+0.24) | obesitas (+0.21) | gap (+0.07),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Solok | Sumatera Barat,obesitas (+0.48) | anc_k1 (+0.20) | persalinan_nakes (+0.08),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bengkalis | Riau,anc_k1 (+0.25) | nikah_dini (+0.13) | miskin (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Indragiri Hilir | Riau,anc_k1 (+0.30) | kepadatan (+0.11) | nikah_dini (+0.09),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Indragiri Hulu | Riau,anc_k1 (+0.25) | kepadatan (+0.13) | nikah_dini (+0.13),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kampar | Riau,anc_k1 (+0.25) | kepadatan (+0.13) | nikah_dini (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kepulauan Meranti | Riau,anc_k1 (+0.28) | kepadatan (+0.21) | nikah_dini (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kuantan Singingi | Riau,anc_k1 (+0.26) | nikah_dini (+0.10) | gap (+0.06),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pelalawan | Riau,anc_k1 (+0.19) | persalinan_nakes (+0.10) | nikah_dini (+0.09),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Rokan Hilir | Riau,anc_k1 (+0.27) | hipertensi (+0.25) | kepadatan (+0.18),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Rokan Hulu | Riau,anc_k1 (+0.27) | hipertensi (+0.20) | nikah_dini (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Siak | Riau,anc_k1 (+0.24) | nikah_dini (+0.09) | faskes_rs (+0.07),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Dumai | Riau,faskes_rs (+0.20) | bed_rs (+0.14) | nikah_dini (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Pekanbaru | Riau,anc_k1 (+0.12) | persalinan_nakes (+0.11) | bpjs (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Batanghari | Jambi,anc_k1 (+0.33) | hipertensi (+0.28) | kepadatan (+0.15),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bungo | Jambi,anc_k1 (+0.40) | hipertensi (+0.27) | gizi_buruk (+0.13),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kerinci | Jambi,gizi_buruk (+0.41) | hipertensi (+0.32) | anc_k1 (+0.26),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Merangin | Jambi,anc_k1 (+0.37) | kepadatan (+0.28) | hipertensi (+0.22),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Muaro Jambi | Jambi,hipertensi (+0.32) | anc_k1 (+0.26) | kepadatan (+0.23),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sarolangun | Jambi,kepadatan (+0.34) | anc_k1 (+0.12) | hipertensi (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tanjung Jabung Barat | Jambi,alkohol (+0.32) | hipertensi (+0.29) | anc_k1 (+0.27),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tanjung Jabung Timur | Jambi,anc_k1 (+0.33) | hipertensi (+0.22) | kepadatan (+0.13),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tebo | Jambi,anc_k1 (+0.27) | kepadatan (+0.12) | hipertensi (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Jambi | Jambi,faskes_rs (+0.24) | obesitas (+0.17) | nikah_dini (+0.09),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Sungai Penuh | Jambi,obesitas (+0.22) | nikah_dini (+0.16) | anc_k1 (+0.14),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Banyuasin | Sumatera Selatan,anc_k1 (+0.19) | nikah_dini (+0.10) | pdrb (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Empat Lawang | Sumatera Selatan,hipertensi (+0.48) | gizi_buruk (+0.31) | alkohol (+0.20),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lahat | Sumatera Selatan,anc_k1 (+0.48) | hipertensi (+0.38) | alkohol (+0.36),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Muara Enim | Sumatera Selatan,gizi_buruk (+0.41) | hipertensi (+0.39) | anc_k1 (+0.29),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Musi Banyuasin | Sumatera Selatan,hipertensi (+0.51) | gizi_buruk (+0.42) | anc_k1 (+0.27),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Musi Rawas | Sumatera Selatan,gizi_buruk (+0.45) | hipertensi (+0.45) | anc_k1 (+0.26),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Musi Rawas Utara | Sumatera Selatan,hipertensi (+0.26) | kepadatan (+0.15) | anc_k1 (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Ogan Ilir | Sumatera Selatan,alkohol (+0.30) | hipertensi (+0.29) | anc_k1 (+0.22),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Ogan Komering Ilir | Sumatera Selatan,hipertensi (+0.47) | gizi_buruk (+0.42) | anc_k1 (+0.31),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Ogan Komering Ulu | Sumatera Selatan,hipertensi (+0.28) | persalinan_nakes (+0.10) | nikah_dini (+0.09),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Ogan Komering Ulu Selatan | Sumatera Selatan,hipertensi (+0.41) | gizi_buruk (+0.39) | alkohol (+0.38),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Ogan Komering Ulu Timur | Sumatera Selatan,hipertensi (+0.20) | nikah_dini (+0.09) | anc_k1 (+0.09),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Penukal Abab Lematang Ilir | Sumatera Selatan,hipertensi (+0.43) | gizi_buruk (+0.31) | anc_k1 (+0.31),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Lubuklinggau | Sumatera Selatan,obesitas (+0.13) | bed_rs (+0.09) | gap (+0.08),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Pagar Alam | Sumatera Selatan,faskes_rs (+0.19) | persalinan_nakes (+0.12) | bpjs (+0.08),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Palembang | Sumatera Selatan,anc_k1 (+0.10) | gap (+0.08) | bed_rs (+0.06),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Prabumulih | Sumatera Selatan,obesitas (+0.18) | bed_rs (+0.09) | gap (+0.08),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bengkulu Selatan | Bengkulu,anc_k1 (+0.39) | alkohol (+0.36) | hipertensi (+0.26),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bengkulu Tengah | Bengkulu,anc_k1 (+0.28) | pdrb (+0.10) | persalinan_nakes (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bengkulu Utara | Bengkulu,anc_k1 (+0.45) | hipertensi (+0.16) | persalinan_nakes (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kaur | Bengkulu,anc_k1 (+0.49) | hipertensi (+0.18) | nikah_dini (+0.09),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kepahiang | Bengkulu,anc_k1 (+0.41) | obesitas (+0.22) | persalinan_nakes (+0.14),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lebong | Bengkulu,anc_k1 (+0.39) | kepadatan (+0.23) | hipertensi (+0.19),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Mukomuko | Bengkulu,obesitas (+0.22) | anc_k1 (+0.21) | persalinan_nakes (+0.13),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Rejang Lebong | Bengkulu,anc_k1 (+0.35) | kepadatan (+0.24) | hipertensi (+0.22),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Seluma | Bengkulu,anc_k1 (+0.33) | hipertensi (+0.32) | nikah_dini (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Bengkulu | Bengkulu,anc_k1 (+0.44) | faskes_rs (+0.26) | persalinan_nakes (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lampung Barat | Lampung,hipertensi (+0.32) | anc_k1 (+0.27) | nikah_dini (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lampung Selatan | Lampung,hipertensi (+0.32) | anc_k1 (+0.31) | kepadatan (+0.16),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lampung Tengah | Lampung,hipertensi (+0.44) | gizi_buruk (+0.32) | anc_k1 (+0.24),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lampung Timur | Lampung,hipertensi (+0.34) | anc_k1 (+0.32) | nikah_dini (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lampung Utara | Lampung,hipertensi (+0.50) | anc_k1 (+0.32) | nikah_dini (+0.14),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Mesuji | Lampung,hipertensi (+0.44) | gizi_buruk (+0.42) | anc_k1 (+0.24),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pesawaran | Lampung,anc_k1 (+0.29) | hipertensi (+0.23) | kepadatan (+0.21),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pesisir Barat | Lampung,hipertensi (+0.46) | anc_k1 (+0.27) | nikah_dini (+0.14),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pringsewu | Lampung,anc_k1 (+0.38) | hipertensi (+0.25) | persalinan_nakes (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tanggamus | Lampung,anc_k1 (+0.17) | nikah_dini (+0.09) | gap (+0.09),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tulang Bawang | Lampung,anc_k1 (+0.33) | hipertensi (+0.27) | kepadatan (+0.17),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tulang Bawang Barat | Lampung,hipertensi (+0.47) | gizi_buruk (+0.40) | alkohol (+0.32),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Way Kanan | Lampung,anc_k1 (+0.35) | hipertensi (+0.27) | gizi_buruk (+0.19),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Bandar Lampung | Lampung,faskes_rs (+0.21) | obesitas (+0.14) | persalinan_nakes (+0.08),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Metro | Lampung,alkohol (+0.24) | nikah_dini (+0.11) | obesitas (+0.08),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bangka | Bangka Belitung,anc_k1 (+0.27) | kepadatan (+0.25) | nikah_dini (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bangka Barat | Bangka Belitung,anc_k1 (+0.29) | nikah_dini (+0.12) | pulau_Jawa (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bangka Selatan | Bangka Belitung,anc_k1 (+0.16) | kepadatan (+0.11) | nikah_dini (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bangka Tengah | Bangka Belitung,anc_k1 (+0.28) | nikah_dini (+0.12) | pulau_Jawa (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Belitung | Bangka Belitung,anc_k1 (+0.27) | pulau_Jawa (+0.10) | nikah_dini (+0.09),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Belitung Timur | Bangka Belitung,anc_k1 (+0.29) | alkohol (+0.27) | nikah_dini (+0.15),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Pangkalpinang | Bangka Belitung,anc_k1 (+0.48) | faskes_rs (+0.20) | kepadatan (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bintan | Kepulauan Riau,anc_k1 (+0.27) | kepadatan (+0.19) | nikah_dini (+0.15),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Karimun | Kepulauan Riau,anc_k1 (+0.31) | alkohol (+0.24) | nikah_dini (+0.15),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kepulauan Anambas | Kepulauan Riau,anc_k1 (+0.28) | nikah_dini (+0.12) | pulau_Jawa (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lingga | Kepulauan Riau,anc_k1 (+0.27) | nikah_dini (+0.10) | pulau_Jawa (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Natuna | Kepulauan Riau,anc_k1 (+0.28) | pulau_Jawa (+0.10) | nikah_dini (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Batam | Kepulauan Riau,persalinan_nakes (+0.12) | bpjs (+0.11) | pulau_Jawa (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Tanjungpinang | Kepulauan Riau,pulau_Jawa (+0.10) | persalinan_nakes (+0.09) | anc_k1 (+0.08),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kepulauan Seribu | DKI Jakarta,anc_k1 (+0.29) | nikah_dini (+0.13) | pulau_Sumatera (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Jakarta Barat | DKI Jakarta,bpjs (+0.18) | faskes_rs (+0.12) | persalinan_nakes (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Jakarta Pusat | DKI Jakarta,bpjs (+0.15) | anc_k1 (+0.11) | faskes_rs (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Jakarta Selatan | DKI Jakarta,alkohol (+0.35) | nikah_dini (+0.13) | anc_k1 (+0.13),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Jakarta Timur | DKI Jakarta,anc_k1 (+0.40) | faskes_rs (+0.21) | bpjs (+0.15),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Jakarta Utara | DKI Jakarta,anc_k1 (+0.12) | bpjs (+0.11) | pulau_Sumatera (+0.08),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bandung | Jawa Barat,anc_k1 (+0.46) | hipertensi (+0.30) | aki (+0.24),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bandung Barat | Jawa Barat,alkohol (+0.24) | nikah_dini (+0.15) | persalinan_nakes (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bekasi | Jawa Barat,hipertensi (+0.53) | anc_k1 (+0.37) | aki (+0.17),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bogor | Jawa Barat,anc_k1 (+0.38) | hipertensi (+0.35) | aki (+0.19),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Ciamis | Jawa Barat,anc_k1 (+0.38) | hipertensi (+0.36) | pulau_Sumatera (+0.13),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Cianjur | Jawa Barat,anc_k1 (+0.45) | aki (+0.20) | pulau_Sumatera (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Cirebon | Jawa Barat,anc_k1 (+0.52) | hipertensi (+0.27) | k4 (+0.18),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Garut | Jawa Barat,hipertensi (+0.39) | alkohol (+0.37) | anc_k1 (+0.29),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Indramayu | Jawa Barat,anc_k1 (+0.50) | hipertensi (+0.29) | pulau_Sumatera (+0.13),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Karawang | Jawa Barat,anc_k1 (+0.35) | hipertensi (+0.28) | aki (+0.18),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kuningan | Jawa Barat,anc_k1 (+0.35) | hipertensi (+0.32) | pulau_Sumatera (+0.13),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Majalengka | Jawa Barat,anc_k1 (+0.39) | hipertensi (+0.34) | pulau_Sumatera (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pangandaran | Jawa Barat,hipertensi (+0.37) | anc_k1 (+0.26) | nikah_dini (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Purwakarta | Jawa Barat,anc_k1 (+0.35) | faskes_rs (+0.21) | persalinan_nakes (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Subang | Jawa Barat,anc_k1 (+0.32) | hipertensi (+0.25) | pulau_Sumatera (+0.13),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sukabumi | Jawa Barat,hipertensi (+0.52) | anc_k1 (+0.37) | aki (+0.19),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sumedang | Jawa Barat,anc_k1 (+0.33) | hipertensi (+0.25) | faskes_rs (+0.14),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tasikmalaya | Jawa Barat,hipertensi (+0.36) | anc_k1 (+0.35) | pulau_Sumatera (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Bandung | Jawa Barat,alkohol (+0.23) | anc_k1 (+0.22) | nikah_dini (+0.15),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Banjar | Jawa Barat,anc_k1 (+0.37) | nikah_dini (+0.17) | faskes_rs (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Bekasi | Jawa Barat,anc_k1 (+0.10) | faskes_rs (+0.07) | pulau_Sumatera (+0.07),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Bogor | Jawa Barat,persalinan_nakes (+0.07) | faskes_rs (+0.07) | bpjs (+0.07),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Cimahi | Jawa Barat,obesitas (+0.13) | faskes_rs (+0.12) | persalinan_nakes (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Cirebon | Jawa Barat,faskes_rs (+0.16) | obesitas (+0.16) | bpjs (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Depok | Jawa Barat,alkohol (+0.33) | anc_k1 (+0.17) | nikah_dini (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Sukabumi | Jawa Barat,obesitas (+0.16) | faskes_rs (+0.14) | bpjs (+0.07),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Tasikmalaya | Jawa Barat,anc_k1 (+0.19) | bed_rs (+0.11) | persalinan_nakes (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Banjarnegara | Jawa Tengah,anc_k1 (+0.45) | nikah_dini (+0.11) | pulau_Sumatera (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Banyumas | Jawa Tengah,anc_k1 (+0.33) | kepadatan (+0.14) | pulau_Sumatera (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Batang | Jawa Tengah,anc_k1 (+0.21) | pulau_Sumatera (+0.11) | nikah_dini (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Blora | Jawa Tengah,anc_k1 (+0.36) | hipertensi (+0.35) | nikah_dini (+0.16),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Boyolali | Jawa Tengah,anc_k1 (+0.31) | nikah_dini (+0.12) | pulau_Sumatera (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Brebes | Jawa Tengah,anc_k1 (+0.37) | kepadatan (+0.14) | pulau_Sumatera (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Cilacap | Jawa Tengah,anc_k1 (+0.31) | faskes_rs (+0.22) | pulau_Sumatera (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Demak | Jawa Tengah,anc_k1 (+0.28) | nikah_dini (+0.11) | pulau_Sumatera (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Grobogan | Jawa Tengah,anc_k1 (+0.32) | alkohol (+0.25) | nikah_dini (+0.17),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Jepara | Jawa Tengah,anc_k1 (+0.43) | k4 (+0.13) | nikah_dini (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Karanganyar | Jawa Tengah,anc_k1 (+0.36) | faskes_rs (+0.30) | nikah_dini (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kebumen | Jawa Tengah,anc_k1 (+0.10) | pulau_Sumatera (+0.10) | persalinan_nakes (+0.09),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kendal | Jawa Tengah,pulau_Sumatera (+0.12) | anc_k1 (+0.11) | nikah_dini (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Klaten | Jawa Tengah,pulau_Sumatera (+0.10) | persalinan_nakes (+0.10) | nikah_dini (+0.09),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kudus | Jawa Tengah,anc_k1 (+0.13) | pulau_Sumatera (+0.11) | pdrb (+0.09),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Magelang | Jawa Tengah,anc_k1 (+0.36) | kepadatan (+0.11) | pulau_Sumatera (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pati | Jawa Tengah,anc_k1 (+0.35) | alkohol (+0.31) | faskes_rs (+0.24),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pekalongan | Jawa Tengah,anc_k1 (+0.38) | faskes_rs (+0.22) | kepadatan (+0.20),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pemalang | Jawa Tengah,pulau_Sumatera (+0.12) | anc_k1 (+0.09) | persalinan_nakes (+0.09),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Purbalingga | Jawa Tengah,anc_k1 (+0.38) | pulau_Sumatera (+0.11) | kepadatan (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Purworejo | Jawa Tengah,alkohol (+0.31) | nikah_dini (+0.12) | anc_k1 (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Rembang | Jawa Tengah,anc_k1 (+0.37) | pulau_Sumatera (+0.11) | persalinan_nakes (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Semarang | Jawa Tengah,anc_k1 (+0.41) | hipertensi (+0.31) | faskes_rs (+0.28),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sragen | Jawa Tengah,anc_k1 (+0.43) | kepadatan (+0.13) | persalinan_nakes (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sukoharjo | Jawa Tengah,anc_k1 (+0.26) | hipertensi (+0.23) | nikah_dini (+0.15),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tegal | Jawa Tengah,anc_k1 (+0.28) | pulau_Sumatera (+0.12) | nikah_dini (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Temanggung | Jawa Tengah,alkohol (+0.30) | hipertensi (+0.26) | anc_k1 (+0.25),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Wonogiri | Jawa Tengah,anc_k1 (+0.40) | pulau_Sumatera (+0.12) | kepadatan (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Wonosobo | Jawa Tengah,pulau_Sumatera (+0.11) | nikah_dini (+0.10) | persalinan_nakes (+0.07),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Magelang | Jawa Tengah,nikah_dini (+0.15) | bpjs (+0.13) | persalinan_nakes (+0.13),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Pekalongan | Jawa Tengah,alkohol (+0.28) | anc_k1 (+0.20) | bpjs (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Salatiga | Jawa Tengah,anc_k1 (+0.13) | bpjs (+0.10) | persalinan_nakes (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Semarang | Jawa Tengah,faskes_rs (+0.12) | anc_k1 (+0.12) | k4 (+0.09),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Surakarta | Jawa Tengah,faskes_rs (+0.17) | pulau_Sumatera (+0.09) | bpjs (+0.07),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Tegal | Jawa Tengah,bpjs (+0.14) | faskes_rs (+0.13) | k4 (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bantul | DI Yogyakarta,anc_k1 (+0.36) | faskes_rs (+0.25) | nikah_dini (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Gunungkidul | DI Yogyakarta,anc_k1 (+0.39) | nikah_dini (+0.12) | pulau_Sumatera (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kulon Progo | DI Yogyakarta,anc_k1 (+0.31) | nikah_dini (+0.12) | pulau_Sumatera (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sleman | DI Yogyakarta,anc_k1 (+0.25) | nikah_dini (+0.11) | pulau_Sumatera (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Yogyakarta | DI Yogyakarta,bpjs (+0.10) | anc_k1 (+0.08) | persalinan_nakes (+0.08),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bangkalan | Jawa Timur,anc_k1 (+0.31) | nikah_dini (+0.12) | pulau_Sumatera (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Banyuwangi | Jawa Timur,anc_k1 (+0.30) | pulau_Sumatera (+0.12) | nikah_dini (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Blitar | Jawa Timur,anc_k1 (+0.28) | hipertensi (+0.24) | pulau_Sumatera (+0.14),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bojonegoro | Jawa Timur,anc_k1 (+0.22) | nikah_dini (+0.11) | pulau_Sumatera (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bondowoso | Jawa Timur,anc_k1 (+0.34) | nikah_dini (+0.13) | pulau_Sumatera (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Gresik | Jawa Timur,anc_k1 (+0.27) | pulau_Sumatera (+0.11) | nikah_dini (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Jember | Jawa Timur,anc_k1 (+0.31) | pulau_Sumatera (+0.11) | faskes_rs (+0.07),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Jombang | Jawa Timur,anc_k1 (+0.34) | nikah_dini (+0.18) | kepadatan (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kediri | Jawa Timur,anc_k1 (+0.35) | alkohol (+0.16) | nikah_dini (+0.15),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lamongan | Jawa Timur,anc_k1 (+0.35) | faskes_rs (+0.25) | nikah_dini (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lumajang | Jawa Timur,anc_k1 (+0.32) | pulau_Sumatera (+0.12) | nikah_dini (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Madiun | Jawa Timur,anc_k1 (+0.37) | kepadatan (+0.13) | pulau_Sumatera (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Magetan | Jawa Timur,anc_k1 (+0.33) | nikah_dini (+0.14) | pulau_Sumatera (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Malang | Jawa Timur,anc_k1 (+0.29) | pulau_Sumatera (+0.12) | nikah_dini (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Mojokerto | Jawa Timur,anc_k1 (+0.27) | pulau_Sumatera (+0.12) | nikah_dini (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Nganjuk | Jawa Timur,anc_k1 (+0.32) | faskes_rs (+0.29) | pulau_Sumatera (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Ngawi | Jawa Timur,anc_k1 (+0.32) | faskes_rs (+0.25) | nikah_dini (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pacitan | Jawa Timur,anc_k1 (+0.37) | alkohol (+0.28) | nikah_dini (+0.16),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pamekasan | Jawa Timur,anc_k1 (+0.35) | hipertensi (+0.29) | pulau_Sumatera (+0.13),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pasuruan | Jawa Timur,anc_k1 (+0.34) | alkohol (+0.31) | faskes_rs (+0.28),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Ponorogo | Jawa Timur,anc_k1 (+0.33) | faskes_rs (+0.27) | pulau_Sumatera (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Probolinggo | Jawa Timur,anc_k1 (+0.37) | pulau_Sumatera (+0.12) | kepadatan (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sampang | Jawa Timur,anc_k1 (+0.37) | faskes_rs (+0.30) | alkohol (+0.18),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sidoarjo | Jawa Timur,anc_k1 (+0.38) | faskes_rs (+0.24) | pulau_Sumatera (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Situbondo | Jawa Timur,anc_k1 (+0.37) | kepadatan (+0.11) | faskes_rs (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sumenep | Jawa Timur,anc_k1 (+0.42) | faskes_rs (+0.29) | alkohol (+0.26),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Trenggalek | Jawa Timur,anc_k1 (+0.36) | kepadatan (+0.13) | nikah_dini (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tuban | Jawa Timur,anc_k1 (+0.32) | pulau_Sumatera (+0.12) | nikah_dini (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tulungagung | Jawa Timur,anc_k1 (+0.34) | nikah_dini (+0.13) | pulau_Sumatera (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Batu | Jawa Timur,anc_k1 (+0.53) | faskes_rs (+0.14) | bpjs (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Blitar | Jawa Timur,faskes_rs (+0.11) | persalinan_nakes (+0.10) | pulau_Sumatera (+0.08),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Kediri | Jawa Timur,bpjs (+0.10) | persalinan_nakes (+0.09) | pulau_Sumatera (+0.08),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Madiun | Jawa Timur,nikah_dini (+0.10) | faskes_rs (+0.09) | k4 (+0.09),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Malang | Jawa Timur,anc_k1 (+0.42) | faskes_rs (+0.13) | bpjs (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Mojokerto | Jawa Timur,anc_k1 (+0.43) | alkohol (+0.31) | faskes_rs (+0.14),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Pasuruan | Jawa Timur,faskes_rs (+0.11) | pulau_Sumatera (+0.08) | persalinan_nakes (+0.08),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Probolinggo | Jawa Timur,nikah_dini (+0.13) | faskes_rs (+0.11) | persalinan_nakes (+0.09),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Surabaya | Jawa Timur,faskes_rs (+0.13) | persalinan_nakes (+0.09) | pulau_Sumatera (+0.08),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lebak | Banten,anc_k1 (+0.40) | pulau_Sumatera (+0.11) | faskes_rs (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pandeglang | Banten,anc_k1 (+0.29) | pulau_Sumatera (+0.11) | nikah_dini (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Serang | Banten,anc_k1 (+0.35) | faskes_rs (+0.21) | hipertensi (+0.18),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tangerang | Banten,anc_k1 (+0.38) | hipertensi (+0.36) | nikah_dini (+0.14),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Cilegon | Banten,nikah_dini (+0.14) | bpjs (+0.13) | faskes_rs (+0.13),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Serang | Banten,bpjs (+0.13) | faskes_rs (+0.10) | pulau_Sumatera (+0.08),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Tangerang | Banten,bpjs (+0.18) | nikah_dini (+0.16) | faskes_rs (+0.14),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Tangerang Selatan | Banten,persalinan_nakes (+0.13) | bpjs (+0.13) | pulau_Sumatera (+0.08),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Badung | Bali,alkohol (+0.33) | anc_k1 (+0.32) | faskes_rs (+0.25),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bangli | Bali,anc_k1 (+0.42) | faskes_rs (+0.28) | kepadatan (+0.14),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Buleleng | Bali,anc_k1 (+0.32) | pulau_Bali & Nusa Tenggara (+0.12) | pulau_Sumatera (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Gianyar | Bali,anc_k1 (+0.36) | pulau_Bali & Nusa Tenggara (+0.12) | pulau_Sumatera (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Jembrana | Bali,anc_k1 (+0.36) | faskes_rs (+0.29) | pulau_Bali & Nusa Tenggara (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Karangasem | Bali,anc_k1 (+0.36) | pulau_Bali & Nusa Tenggara (+0.12) | pulau_Sumatera (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Klungkung | Bali,anc_k1 (+0.40) | pulau_Bali & Nusa Tenggara (+0.12) | pulau_Sumatera (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tabanan | Bali,anc_k1 (+0.35) | pulau_Bali & Nusa Tenggara (+0.12) | pulau_Sumatera (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Denpasar | Bali,anc_k1 (+0.24) | pulau_Bali & Nusa Tenggara (+0.21) | pulau_Jawa (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bima | Nusa Tenggara Barat,akb (+1.49) | hipertensi (+0.46) | anc_k1 (+0.36),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Dompu | Nusa Tenggara Barat,hipertensi (+0.28) | akb (+0.28) | obesitas (+0.20),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lombok Barat | Nusa Tenggara Barat,akb (+2.15) | hipertensi (+0.38) | kepadatan (+0.28),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lombok Tengah | Nusa Tenggara Barat,akb (+1.49) | hipertensi (+0.44) | anc_k1 (+0.35),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lombok Timur | Nusa Tenggara Barat,akb (+0.49) | hipertensi (+0.48) | gizi_buruk (+0.20),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lombok Utara | Nusa Tenggara Barat,akb (+0.61) | hipertensi (+0.49) | anc_k1 (+0.35),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sumbawa | Nusa Tenggara Barat,akb (+2.54) | hipertensi (+0.49) | bblr (+0.49),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sumbawa Barat | Nusa Tenggara Barat,akb (+2.19) | hipertensi (+0.53) | anc_k1 (+0.33),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Bima | Nusa Tenggara Barat,obesitas (+0.34) | hipertensi (+0.30) | kb_aktif (+0.26),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Mataram | Nusa Tenggara Barat,obesitas (+0.40) | gizi_buruk (+0.38) | hipertensi (+0.35),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Alor | Nusa Tenggara Timur,akb (+2.90) | bblr (+1.03) | anemia (+1.00),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Belu | Nusa Tenggara Timur,akb (+3.46) | gizi_buruk (+1.80) | bblr (+1.51),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Ende | Nusa Tenggara Timur,akb (+2.36) | hipertensi (+0.74) | bblr (+0.52),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Flores Timur | Nusa Tenggara Timur,akb (+3.30) | gizi_buruk (+1.81) | anemia (+1.24),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kupang | Nusa Tenggara Timur,akb (+2.52) | anemia (+0.59) | hipertensi (+0.51),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lembata | Nusa Tenggara Timur,akb (+3.10) | bblr (+1.34) | anemia (+1.25),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Malaka | Nusa Tenggara Timur,akb (+3.01) | bblr (+1.33) | anemia (+1.24),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Manggarai | Nusa Tenggara Timur,akb (+3.07) | bblr (+1.35) | anemia (+1.26),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Manggarai Barat | Nusa Tenggara Timur,akb (+2.78) | anemia (+1.01) | hipertensi (+0.53),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Manggarai Timur | Nusa Tenggara Timur,akb (+1.85) | hipertensi (+0.64) | bblr (+0.54),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Nagekeo | Nusa Tenggara Timur,akb (+3.03) | gizi_buruk (+1.40) | anemia (+1.04),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Ngada | Nusa Tenggara Timur,akb (+2.31) | anemia (+1.06) | hipertensi (+0.56),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Rote Ndao | Nusa Tenggara Timur,akb (+2.69) | bblr (+1.03) | anemia (+0.88),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sabu Raijua | Nusa Tenggara Timur,akb (+3.07) | bblr (+1.36) | anemia (+1.20),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sikka | Nusa Tenggara Timur,akb (+3.23) | bblr (+1.38) | anemia (+0.97),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sumba Barat | Nusa Tenggara Timur,akb (+2.33) | hipertensi (+0.74) | bblr (+0.52),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sumba Barat Daya | Nusa Tenggara Timur,akb (+2.68) | anemia (+1.12) | hipertensi (+0.74),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sumba Tengah | Nusa Tenggara Timur,akb (+3.16) | gizi_buruk (+1.42) | bblr (+1.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sumba Timur | Nusa Tenggara Timur,akb (+2.95) | bblr (+1.37) | anemia (+1.21),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Timor Tengah Selatan | Nusa Tenggara Timur,akb (+2.14) | anemia (+0.75) | hipertensi (+0.57),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Timor Tengah Utara | Nusa Tenggara Timur,akb (+2.37) | bblr (+0.63) | hipertensi (+0.61),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Kupang | Nusa Tenggara Timur,akb (+2.23) | hipertensi (+0.51) | kb_aktif (+0.33),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bengkayang | Kalimantan Barat,pulau_Kalimantan (+0.75) | gizi_buruk (+0.47) | kepadatan (+0.28),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kapuas Hulu | Kalimantan Barat,pulau_Kalimantan (+0.78) | gizi_buruk (+0.43) | hipertensi (+0.37),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kayong Utara | Kalimantan Barat,pulau_Kalimantan (+0.62) | anc_k1 (+0.35) | gizi_buruk (+0.33),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Ketapang | Kalimantan Barat,pulau_Kalimantan (+0.78) | hipertensi (+0.24) | kepadatan (+0.19),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kubu Raya | Kalimantan Barat,pulau_Kalimantan (+0.88) | gizi_buruk (+0.44) | anc_k1 (+0.35),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Landak | Kalimantan Barat,pulau_Kalimantan (+0.57) | gizi_buruk (+0.48) | hipertensi (+0.40),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Melawi | Kalimantan Barat,pulau_Kalimantan (+0.76) | alkohol (+0.43) | hipertensi (+0.30),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Mempawah | Kalimantan Barat,pulau_Kalimantan (+0.65) | gizi_buruk (+0.45) | hipertensi (+0.40),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sambas | Kalimantan Barat,pulau_Kalimantan (+0.72) | alkohol (+0.45) | gizi_buruk (+0.43),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sanggau | Kalimantan Barat,pulau_Kalimantan (+0.84) | anc_k1 (+0.37) | hipertensi (+0.30),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sekadau | Kalimantan Barat,pulau_Kalimantan (+0.76) | anc_k1 (+0.44) | hipertensi (+0.26),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sintang | Kalimantan Barat,pulau_Kalimantan (+0.60) | gizi_buruk (+0.43) | anemia (+0.37),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Pontianak | Kalimantan Barat,pulau_Kalimantan (+0.61) | obesitas (+0.15) | anc_k1 (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Singkawang | Kalimantan Barat,pulau_Kalimantan (+0.74) | aki (+0.10) | faskes_rs (+0.08),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Barito Selatan | Kalimantan Tengah,pulau_Kalimantan (+0.86) | anc_k1 (+0.36) | hipertensi (+0.27),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Barito Timur | Kalimantan Tengah,pulau_Kalimantan (+0.92) | anc_k1 (+0.36) | hipertensi (+0.28),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Barito Utara | Kalimantan Tengah,pulau_Kalimantan (+0.76) | hipertensi (+0.37) | anc_k1 (+0.32),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Gunung Mas | Kalimantan Tengah,pulau_Kalimantan (+0.83) | anc_k1 (+0.37) | hipertensi (+0.28),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kapuas | Kalimantan Tengah,pulau_Kalimantan (+0.85) | hipertensi (+0.39) | anc_k1 (+0.36),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Katingan | Kalimantan Tengah,pulau_Kalimantan (+0.94) | anc_k1 (+0.33) | kepadatan (+0.25),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kotawaringin Barat | Kalimantan Tengah,pulau_Kalimantan (+0.87) | anc_k1 (+0.37) | kepadatan (+0.16),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kotawaringin Timur | Kalimantan Tengah,pulau_Kalimantan (+0.76) | hipertensi (+0.29) | anc_k1 (+0.26),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lamandau | Kalimantan Tengah,pulau_Kalimantan (+0.73) | hipertensi (+0.40) | anc_k1 (+0.28),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Murung Raya | Kalimantan Tengah,pulau_Kalimantan (+0.89) | anc_k1 (+0.27) | hipertensi (+0.25),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pulang Pisau | Kalimantan Tengah,pulau_Kalimantan (+0.88) | gizi_buruk (+0.42) | anc_k1 (+0.30),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sukamara | Kalimantan Tengah,pulau_Kalimantan (+0.78) | anc_k1 (+0.41) | hipertensi (+0.26),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Seruyan | Kalimantan Tengah,pulau_Kalimantan (+0.82) | anc_k1 (+0.41) | hipertensi (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Palangka Raya | Kalimantan Tengah,pulau_Kalimantan (+0.69) | faskes_rs (+0.13) | persalinan_nakes (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Balangan | Kalimantan Selatan,pulau_Kalimantan (+0.85) | anc_k1 (+0.35) | kepadatan (+0.25),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Banjar | Kalimantan Selatan,pulau_Kalimantan (+0.87) | anc_k1 (+0.38) | hipertensi (+0.26),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Barito Kuala | Kalimantan Selatan,pulau_Kalimantan (+0.75) | anc_k1 (+0.46) | kepadatan (+0.13),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Hulu Sungai Selatan | Kalimantan Selatan,pulau_Kalimantan (+0.82) | anc_k1 (+0.36) | hipertensi (+0.26),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Hulu Sungai Tengah | Kalimantan Selatan,pulau_Kalimantan (+0.86) | alkohol (+0.42) | anc_k1 (+0.35),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Hulu Sungai Utara | Kalimantan Selatan,pulau_Kalimantan (+0.89) | anc_k1 (+0.32) | kepadatan (+0.27),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kotabaru | Kalimantan Selatan,pulau_Kalimantan (+0.90) | anc_k1 (+0.31) | pulau_Sumatera (+0.13),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tabalong | Kalimantan Selatan,pulau_Kalimantan (+0.78) | kepadatan (+0.29) | anc_k1 (+0.17),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tanah Bumbu | Kalimantan Selatan,pulau_Kalimantan (+0.84) | hipertensi (+0.24) | anc_k1 (+0.17),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tanah Laut | Kalimantan Selatan,pulau_Kalimantan (+0.93) | alkohol (+0.43) | anc_k1 (+0.34),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tapin | Kalimantan Selatan,pulau_Kalimantan (+0.93) | anc_k1 (+0.27) | hipertensi (+0.25),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Banjarbaru | Kalimantan Selatan,pulau_Kalimantan (+0.76) | pulau_Sumatera (+0.11) | persalinan_nakes (+0.09),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Banjarmasin | Kalimantan Selatan,pulau_Kalimantan (+0.73) | persalinan_nakes (+0.12) | pulau_Sumatera (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Berau | Kalimantan Timur,pulau_Kalimantan (+0.77) | anc_k1 (+0.28) | kepadatan (+0.16),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kutai Barat | Kalimantan Timur,pulau_Kalimantan (+0.74) | anc_k1 (+0.34) | pulau_Sumatera (+0.13),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kutai Kartanegara | Kalimantan Timur,pulau_Kalimantan (+0.69) | pulau_Sumatera (+0.12) | pulau_Jawa (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kutai Timur | Kalimantan Timur,pulau_Kalimantan (+0.75) | alkohol (+0.30) | anc_k1 (+0.28),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Mahakam Ulu | Kalimantan Timur,pulau_Kalimantan (+0.72) | anc_k1 (+0.18) | pulau_Sumatera (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Paser | Kalimantan Timur,pulau_Kalimantan (+0.73) | anc_k1 (+0.28) | pulau_Sumatera (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Penajam Paser Utara | Kalimantan Timur,pulau_Kalimantan (+0.73) | anc_k1 (+0.26) | kepadatan (+0.17),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Balikpapan | Kalimantan Timur,pulau_Kalimantan (+0.59) | faskes_rs (+0.16) | bpjs (+0.13),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Bontang | Kalimantan Timur,pulau_Kalimantan (+0.70) | pulau_Sumatera (+0.12) | pulau_Jawa (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Samarinda | Kalimantan Timur,pulau_Kalimantan (+0.66) | faskes_rs (+0.15) | bpjs (+0.13),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bulungan | Kalimantan Utara,pulau_Kalimantan (+0.76) | anc_k1 (+0.31) | kepadatan (+0.24),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Malinau | Kalimantan Utara,pulau_Kalimantan (+0.74) | anc_k1 (+0.33) | pulau_Sumatera (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Nunukan | Kalimantan Utara,pulau_Kalimantan (+0.85) | anc_k1 (+0.27) | hipertensi (+0.22),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tana Tidung | Kalimantan Utara,pulau_Kalimantan (+0.69) | kepadatan (+0.12) | pulau_Sumatera (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Tarakan | Kalimantan Utara,pulau_Kalimantan (+0.68) | nikah_dini (+0.11) | pulau_Sumatera (+0.10),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bolaang Mongondow | Sulawesi Utara,pulau_Sulawesi (+0.38) | anc_k1 (+0.27) | alkohol (+0.23),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bolaang Mongondow Selatan | Sulawesi Utara,pulau_Sulawesi (+0.38) | anc_k1 (+0.28) | pulau_Sumatera (+0.13),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bolaang Mongondow Timur | Sulawesi Utara,pulau_Sulawesi (+0.39) | anc_k1 (+0.31) | pulau_Sumatera (+0.13),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bolaang Mongondow Utara | Sulawesi Utara,pulau_Sulawesi (+0.37) | anc_k1 (+0.28) | kepadatan (+0.25),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kepulauan Sangihe | Sulawesi Utara,pulau_Sulawesi (+0.37) | anc_k1 (+0.26) | kepadatan (+0.25),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kepulauan Siau Tagulandang Biaro | Sulawesi Utara,pulau_Sulawesi (+0.36) | anc_k1 (+0.26) | pulau_Sumatera (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kepulauan Talaud | Sulawesi Utara,pulau_Sulawesi (+0.47) | anc_k1 (+0.24) | kepadatan (+0.13),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Minahasa | Sulawesi Utara,pulau_Sulawesi (+0.37) | anc_k1 (+0.25) | pulau_Sumatera (+0.13),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Minahasa Selatan | Sulawesi Utara,pulau_Sulawesi (+0.39) | anc_k1 (+0.28) | kepadatan (+0.25),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Minahasa Tenggara | Sulawesi Utara,pulau_Sulawesi (+0.37) | anc_k1 (+0.28) | pulau_Sumatera (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Minahasa Utara | Sulawesi Utara,pulau_Sulawesi (+0.36) | anc_k1 (+0.25) | pulau_Sumatera (+0.12),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Bitung | Sulawesi Utara,pulau_Sulawesi (+0.42) | anc_k1 (+0.40) | alkohol (+0.20),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Kotamobagu | Sulawesi Utara,pulau_Sulawesi (+0.42) | faskes_rs (+0.16) | anc_k1 (+0.13),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Manado | Sulawesi Utara,pulau_Sulawesi (+0.46) | alkohol (+0.29) | faskes_rs (+0.24),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Tomohon | Sulawesi Utara,pulau_Sulawesi (+0.44) | faskes_rs (+0.19) | pulau_Jawa (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Banggai | Sulawesi Tengah,gizi_buruk (+0.65) | hipertensi (+0.49) | pulau_Sulawesi (+0.40),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Banggai Kepulauan | Sulawesi Tengah,gizi_buruk (+0.33) | pulau_Sulawesi (+0.31) | hipertensi (+0.25),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Banggai Laut | Sulawesi Tengah,bblr (+0.77) | hipertensi (+0.65) | gizi_buruk (+0.45),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Buol | Sulawesi Tengah,anemia (+0.75) | gizi_buruk (+0.64) | pulau_Sulawesi (+0.39),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Donggala | Sulawesi Tengah,gizi_buruk (+0.61) | hipertensi (+0.48) | pulau_Sulawesi (+0.42),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Morowali | Sulawesi Tengah,gizi_buruk (+0.63) | hipertensi (+0.48) | anc_k1 (+0.39),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Morowali Utara | Sulawesi Tengah,anemia (+0.91) | hipertensi (+0.48) | pulau_Sulawesi (+0.42),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Parigi Moutong | Sulawesi Tengah,gizi_buruk (+0.44) | pulau_Sulawesi (+0.35) | hipertensi (+0.23),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Poso | Sulawesi Tengah,gizi_buruk (+0.64) | hipertensi (+0.52) | pulau_Sulawesi (+0.42),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sigi | Sulawesi Tengah,gizi_buruk (+0.72) | anemia (+0.70) | hipertensi (+0.50),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tojo Una-Una | Sulawesi Tengah,gizi_buruk (+0.65) | hipertensi (+0.53) | pulau_Sulawesi (+0.39),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tolitoli | Sulawesi Tengah,gizi_buruk (+0.54) | hipertensi (+0.48) | pulau_Sulawesi (+0.46),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Palu | Sulawesi Tengah,obesitas (+0.31) | pulau_Sulawesi (+0.31) | nikah_dini (+0.14),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bantaeng | Sulawesi Selatan,pulau_Sulawesi (+0.33) | gap (+0.11) | pulau_Sumatera (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Barru | Sulawesi Selatan,anc_k1 (+0.37) | alkohol (+0.37) | pulau_Sulawesi (+0.36),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bone | Sulawesi Selatan,anc_k1 (+0.49) | pulau_Sulawesi (+0.33) | kepadatan (+0.24),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bulukumba | Sulawesi Selatan,hipertensi (+0.50) | pulau_Sulawesi (+0.40) | gizi_buruk (+0.38),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Enrekang | Sulawesi Selatan,pulau_Sulawesi (+0.35) | anc_k1 (+0.28) | hipertensi (+0.28),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Gowa | Sulawesi Selatan,hipertensi (+0.43) | pulau_Sulawesi (+0.41) | gizi_buruk (+0.34),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Jeneponto | Sulawesi Selatan,hipertensi (+0.54) | pulau_Sulawesi (+0.39) | gizi_buruk (+0.39),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kepulauan Selayar | Sulawesi Selatan,hipertensi (+0.49) | pulau_Sulawesi (+0.41) | gizi_buruk (+0.40),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Luwu | Sulawesi Selatan,gizi_buruk (+0.42) | pulau_Sulawesi (+0.39) | hipertensi (+0.31),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Luwu Timur | Sulawesi Selatan,pulau_Sulawesi (+0.40) | alkohol (+0.37) | anc_k1 (+0.29),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Luwu Utara | Sulawesi Selatan,gizi_buruk (+0.41) | pulau_Sulawesi (+0.40) | anc_k1 (+0.30),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Maros | Sulawesi Selatan,pulau_Sulawesi (+0.33) | kepadatan (+0.31) | anc_k1 (+0.18),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pangkajene dan Kepulauan | Sulawesi Selatan,gizi_buruk (+0.59) | pulau_Sulawesi (+0.43) | anc_k1 (+0.35),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pinrang | Sulawesi Selatan,pulau_Sulawesi (+0.34) | gizi_buruk (+0.32) | kepadatan (+0.24),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sidenreng Rappang | Sulawesi Selatan,anemia (+0.68) | pulau_Sulawesi (+0.46) | hipertensi (+0.43),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sinjai | Sulawesi Selatan,hipertensi (+0.50) | anc_k1 (+0.41) | pulau_Sulawesi (+0.40),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Soppeng | Sulawesi Selatan,anc_k1 (+0.38) | pulau_Sulawesi (+0.37) | gizi_buruk (+0.31),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Takalar | Sulawesi Selatan,anc_k1 (+0.43) | pulau_Sulawesi (+0.39) | hipertensi (+0.28),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tana Toraja | Sulawesi Selatan,hipertensi (+0.52) | pulau_Sulawesi (+0.47) | alkohol (+0.44),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Toraja Utara | Sulawesi Selatan,anc_k1 (+0.36) | pulau_Sulawesi (+0.35) | kepadatan (+0.21),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Wajo | Sulawesi Selatan,gizi_buruk (+0.43) | anc_k1 (+0.42) | pulau_Sulawesi (+0.35),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Makassar | Sulawesi Selatan,pulau_Sulawesi (+0.34) | obesitas (+0.32) | faskes_rs (+0.19),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Palopo | Sulawesi Selatan,pulau_Sulawesi (+0.29) | obesitas (+0.25) | gap (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Parepare | Sulawesi Selatan,pulau_Sulawesi (+0.36) | faskes_rs (+0.26) | nikah_dini (+0.18),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bombana | Sulawesi Tenggara,anc_k1 (+0.43) | pulau_Sulawesi (+0.36) | hipertensi (+0.33),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Buton | Sulawesi Tenggara,hipertensi (+0.52) | gizi_buruk (+0.43) | pulau_Sulawesi (+0.42),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Buton Selatan | Sulawesi Tenggara,pulau_Sulawesi (+0.33) | hipertensi (+0.26) | anc_k1 (+0.24),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Buton Tengah | Sulawesi Tenggara,gizi_buruk (+0.62) | hipertensi (+0.52) | pulau_Sulawesi (+0.41),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Buton Utara | Sulawesi Tenggara,gizi_buruk (+0.61) | hipertensi (+0.50) | anc_k1 (+0.41),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kolaka | Sulawesi Tenggara,gizi_buruk (+0.41) | pulau_Sulawesi (+0.38) | anemia (+0.37),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kolaka Timur | Sulawesi Tenggara,anc_k1 (+0.40) | pulau_Sulawesi (+0.35) | hipertensi (+0.28),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kolaka Utara | Sulawesi Tenggara,hipertensi (+0.52) | gizi_buruk (+0.44) | pulau_Sulawesi (+0.41),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Konawe | Sulawesi Tenggara,hipertensi (+0.58) | gizi_buruk (+0.44) | pulau_Sulawesi (+0.39),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Konawe Kepulauan | Sulawesi Tenggara,gizi_buruk (+0.59) | anc_k1 (+0.37) | pulau_Sulawesi (+0.36),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Konawe Selatan | Sulawesi Tenggara,anc_k1 (+0.44) | gizi_buruk (+0.42) | pulau_Sulawesi (+0.36),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Konawe Utara | Sulawesi Tenggara,hipertensi (+0.49) | gizi_buruk (+0.46) | pulau_Sulawesi (+0.40),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Muna | Sulawesi Tenggara,hipertensi (+0.64) | bblr (+0.49) | pulau_Sulawesi (+0.42),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Muna Barat | Sulawesi Tenggara,pulau_Sulawesi (+0.33) | kepadatan (+0.27) | gizi_buruk (+0.19),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Wakatobi | Sulawesi Tenggara,gizi_buruk (+0.57) | hipertensi (+0.47) | pulau_Sulawesi (+0.41),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Baubau | Sulawesi Tenggara,pulau_Sulawesi (+0.32) | faskes_rs (+0.25) | obesitas (+0.18),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Kendari | Sulawesi Tenggara,obesitas (+0.35) | pulau_Sulawesi (+0.29) | anc_k1 (+0.16),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Boalemo | Gorontalo,hipertensi (+0.53) | bblr (+0.50) | pulau_Sulawesi (+0.42),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bone Bolango | Gorontalo,pulau_Sulawesi (+0.37) | hipertensi (+0.25) | obesitas (+0.21),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Gorontalo | Gorontalo,hipertensi (+0.56) | gizi_buruk (+0.51) | pulau_Sulawesi (+0.39),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Gorontalo Utara | Gorontalo,hipertensi (+0.47) | gizi_buruk (+0.43) | pulau_Sulawesi (+0.40),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pohuwato | Gorontalo,pulau_Sulawesi (+0.35) | hipertensi (+0.31) | obesitas (+0.21),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Gorontalo | Gorontalo,obesitas (+0.32) | pulau_Sulawesi (+0.29) | kb_aktif (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Majene | Sulawesi Barat,akb (+1.50) | hipertensi (+0.63) | pulau_Sulawesi (+0.38),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Mamasa | Sulawesi Barat,gizi_buruk (+0.68) | hipertensi (+0.54) | alkohol (+0.43),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Mamuju | Sulawesi Barat,hipertensi (+0.69) | gizi_buruk (+0.51) | pulau_Sulawesi (+0.34),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Mamuju Tengah | Sulawesi Barat,bblr (+0.61) | hipertensi (+0.49) | gizi_buruk (+0.42),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pasangkayu | Sulawesi Barat,hipertensi (+0.63) | bblr (+0.44) | pulau_Sulawesi (+0.37),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Polewali Mandar | Sulawesi Barat,gizi_buruk (+0.77) | hipertensi (+0.55) | pulau_Sulawesi (+0.36),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Buru | Maluku,akb (+1.73) | hipertensi (+0.57) | anc_k1 (+0.36),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Buru Selatan | Maluku,gizi_buruk (+0.75) | hipertensi (+0.40) | obesitas (+0.38),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kepulauan Aru | Maluku,gizi_buruk (+0.50) | obesitas (+0.42) | hipertensi (+0.36),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Maluku Barat Daya | Maluku,hipertensi (+0.54) | obesitas (+0.33) | bblr (+0.29),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Maluku Tengah | Maluku,hipertensi (+0.55) | gizi_buruk (+0.49) | obesitas (+0.40),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Maluku Tenggara | Maluku,hipertensi (+0.64) | gizi_buruk (+0.62) | anc_k1 (+0.37),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kepulauan Tanimbar | Maluku,akb (+0.57) | hipertensi (+0.46) | gizi_buruk (+0.28),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Seram Bagian Barat | Maluku,gizi_buruk (+0.74) | hipertensi (+0.54) | kepadatan (+0.41),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Seram Bagian Timur | Maluku,akb (+1.46) | anemia (+0.85) | hipertensi (+0.61),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Ambon | Maluku,hipertensi (+0.58) | gizi_buruk (+0.44) | obesitas (+0.39),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Tual | Maluku,gizi_buruk (+0.40) | obesitas (+0.37) | hipertensi (+0.34),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Halmahera Barat | Maluku Utara,hipertensi (+0.63) | anc_k1 (+0.34) | akb (+0.26),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Halmahera Selatan | Maluku Utara,hipertensi (+0.51) | gizi_buruk (+0.45) | obesitas (+0.39),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Halmahera Tengah | Maluku Utara,akb (+1.45) | hipertensi (+0.58) | anc_k1 (+0.34),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Halmahera Timur | Maluku Utara,hipertensi (+0.54) | gizi_buruk (+0.36) | akb (+0.36),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Halmahera Utara | Maluku Utara,hipertensi (+0.54) | gizi_buruk (+0.41) | obesitas (+0.36),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kepulauan Sula | Maluku Utara,anemia (+0.79) | hipertensi (+0.45) | anc_k1 (+0.40),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pulau Morotai | Maluku Utara,hipertensi (+0.56) | gizi_buruk (+0.41) | anemia (+0.37),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pulau Taliabu | Maluku Utara,hipertensi (+0.48) | gizi_buruk (+0.38) | obesitas (+0.34),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Ternate | Maluku Utara,obesitas (+0.33) | bed_rs (+0.15) | aki (+0.11),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Tidore Kepulauan | Maluku Utara,obesitas (+0.40) | kb_aktif (+0.19) | bed_rs (+0.09),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Fakfak | Papua Barat,akb (+2.64) | anemia (+1.11) | hipertensi (+0.67),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kaimana | Papua Barat,akb (+2.34) | anemia (+0.79) | hipertensi (+0.59),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Manokwari | Papua Barat,akb (+2.56) | anemia (+1.07) | hipertensi (+0.47),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Manokwari Selatan | Papua Barat,akb (+2.68) | anemia (+0.85) | hipertensi (+0.57),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pegunungan Arfak | Papua Barat,akb (+2.23) | bblr (+0.45) | hipertensi (+0.45),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Teluk Bintuni | Papua Barat,akb (+2.26) | hipertensi (+0.51) | bblr (+0.38),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Teluk Wondama | Papua Barat,akb (+2.33) | anemia (+1.07) | hipertensi (+0.53),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Biak Numfor | Papua,akb (+3.75) | gizi_buruk (+1.81) | bblr (+1.76),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Jayapura | Papua,akb (+3.24) | gizi_buruk (+2.04) | bblr (+1.50),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Keerom | Papua,akb (+3.12) | bblr (+1.39) | gizi_buruk (+1.37),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kepulauan Yapen | Papua,akb (+3.82) | gizi_buruk (+2.25) | bblr (+1.79),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Mamberamo Raya | Papua,akb (+3.55) | gizi_buruk (+2.06) | bblr (+1.56),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sarmi | Papua,akb (+2.82) | anemia (+1.19) | gizi_buruk (+0.73),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Supiori | Papua,akb (+3.33) | gizi_buruk (+1.78) | bblr (+1.47),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Waropen | Papua,akb (+3.65) | gizi_buruk (+2.32) | bblr (+1.92),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Jayapura | Papua,akb (+2.28) | bblr (+0.56) | hipertensi (+0.52),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Asmat | Papua Selatan,akb (+3.06) | bblr (+1.30) | anemia (+0.95),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Boven Digoel | Papua Selatan,akb (+3.60) | gizi_buruk (+2.00) | anemia (+1.38),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Mappi | Papua Selatan,akb (+2.55) | anemia (+1.09) | hipertensi (+0.59),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Merauke | Papua Selatan,akb (+2.97) | bblr (+1.28) | anemia (+1.21),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Deiyai | Papua Tengah,akb (+3.68) | gizi_buruk (+2.31) | bblr (+1.80),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Dogiyai | Papua Tengah,akb (+3.62) | gizi_buruk (+2.02) | bblr (+1.74),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Intan Jaya | Papua Tengah,akb (+3.18) | gizi_buruk (+1.74) | anemia (+1.20),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Mimika | Papua Tengah,akb (+2.45) | gizi_buruk (+0.75) | anemia (+0.61),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Nabire | Papua Tengah,akb (+3.74) | gizi_buruk (+2.04) | bblr (+1.78),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Paniai | Papua Tengah,akb (+3.40) | gizi_buruk (+2.04) | bblr (+1.70),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Puncak | Papua Tengah,akb (+2.98) | bblr (+1.28) | anemia (+1.15),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Puncak Jaya | Papua Tengah,akb (+2.76) | anemia (+1.18) | gizi_buruk (+0.76),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Jayawijaya | Papua Pegunungan,akb (+3.97) | gizi_buruk (+2.31) | bblr (+1.84),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lanny Jaya | Papua Pegunungan,akb (+3.60) | gizi_buruk (+2.02) | bblr (+1.76),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Mamberamo Tengah | Papua Pegunungan,akb (+4.03) | gizi_buruk (+2.26) | bblr (+1.87),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Nduga | Papua Pegunungan,akb (+3.35) | gizi_buruk (+2.01) | bblr (+1.47),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pegunungan Bintang | Papua Pegunungan,akb (+3.76) | gizi_buruk (+2.21) | bblr (+1.46),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tolikara | Papua Pegunungan,akb (+3.83) | gizi_buruk (+2.25) | bblr (+1.76),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Yahukimo | Papua Pegunungan,akb (+4.15) | gizi_buruk (+2.33) | bblr (+1.88),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Yalimo | Papua Pegunungan,akb (+4.14) | gizi_buruk (+2.91) | bblr (+1.93),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Maybrat | Papua Barat Daya,akb (+2.32) | anemia (+1.06) | bblr (+0.64),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Raja Ampat | Papua Barat Daya,akb (+1.74) | anemia (+1.03) | bblr (+0.47),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sorong | Papua Barat Daya,akb (+3.32) | gizi_buruk (+1.77) | bblr (+1.45),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sorong Selatan | Papua Barat Daya,akb (+2.41) | anemia (+1.03) | bblr (+0.66),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tambrauw | Papua Barat Daya,akb (+2.20) | anemia (+0.85) | hipertensi (+0.56),Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Sorong | Papua Barat Daya,akb (+2.27) | bblr (+0.59) | hipertensi (+0.55),Hasil eksperimen pada data simulasi; bukan kondisi aktual

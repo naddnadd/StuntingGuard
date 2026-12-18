@@ -1,0 +1,16 @@
+kriteria,bobot_kriteria,indikator,label,sumber,bobot_lokal,bobot_global,status_data
+Beban stunting,0.3523107104680115,pred_stunting,Simulasi proyeksi prevalensi stunting,kab (model B),0.75,0.26423303285100863,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Beban stunting,0.3523107104680115,pct_berisiko,Keluarga berisiko stunting,provinsi (SIGA),0.25,0.08807767761700287,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kesehatan ibu & anak,0.15211872337332422,k4_gap,Kesenjangan cakupan K4,kab,0.5,0.07605936168666211,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kesehatan ibu & anak,0.15211872337332422,imunisasi_gap,Kesenjangan imunisasi dasar,kab,0.5,0.07605936168666211,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+KB & usia reproduksi,0.142466538923166,kb_gap,Kesenjangan peserta KB aktif,kab,0.4000000000000001,0.05698661556926641,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+KB & usia reproduksi,0.142466538923166,nikah_dini,Pernikahan dini,kab,0.39999999999999997,0.056986615569266395,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+KB & usia reproduksi,0.142466538923166,pct_pus_4terlalu,PUS dengan faktor 4 terlalu,provinsi (SIGA),0.20000000000000004,0.028493307784633205,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Sanitasi & air,0.12577203456935132,pct_air_tdk_layak,Keluarga dengan air minum tidak layak,provinsi (SIGA),0.5,0.06288601728467566,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Sanitasi & air,0.12577203456935132,pct_jamban_tdk_layak,Keluarga dengan jamban tidak layak,provinsi (SIGA),0.5,0.06288601728467566,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Sosial-ekonomi & akses layanan,0.10155995809679563,miskin,Penduduk miskin,kab,0.5999999999999999,0.06093597485807736,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Sosial-ekonomi & akses layanan,0.10155995809679563,bpjs_gap,Kesenjangan kepesertaan JKN,kab,0.2000000000000001,0.020311991619359135,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Sosial-ekonomi & akses layanan,0.10155995809679563,faskes_gap,Kesenjangan kelengkapan faskes RS,kab,0.19999999999999998,0.020311991619359124,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Pangan & pendidikan (BPS),0.12577203456935132,undernourish,Prevalensi kurang pangan (undernourishment),provinsi (BPS),0.4000000000000001,0.05030881382774054,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Pangan & pendidikan (BPS),0.12577203456935132,ikp_gap,Kesenjangan indeks ketahanan pangan,provinsi (BPS),0.39999999999999997,0.05030881382774052,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Pangan & pendidikan (BPS),0.12577203456935132,sekolah_gap,Kesenjangan lama sekolah (acuan 12 tahun),provinsi (BPS),0.20000000000000004,0.02515440691387027,Hasil eksperimen pada data simulasi; bukan kondisi aktual

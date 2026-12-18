@@ -1,0 +1,515 @@
+id_wilayah,provinsi,tahun_fitur,tahun_target,stunting_2021,stunting_2023_aktual,pred_stunting,status_data
+Kabupaten Aceh Barat | Aceh,Aceh,2021,2023,34.02,31.8,33.31734121356484,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Aceh Barat Daya | Aceh,Aceh,2021,2023,33.66,30.22,31.864977958032007,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Aceh Besar | Aceh,Aceh,2021,2023,32.07,29.65,30.764250244262048,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Aceh Jaya | Aceh,Aceh,2021,2023,33.12,33.02,32.13769977474683,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Aceh Selatan | Aceh,Aceh,2021,2023,34.12,31.98,33.134493365687746,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Aceh Singkil | Aceh,Aceh,2021,2023,34.06,31.28,32.93861393930576,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Aceh Tamiang | Aceh,Aceh,2021,2023,32.74,30.16,31.748292613264653,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Aceh Tengah | Aceh,Aceh,2021,2023,30.82,29.31,30.027540218184477,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Aceh Tenggara | Aceh,Aceh,2021,2023,32.93,30.42,31.898673079519273,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Aceh Timur | Aceh,Aceh,2021,2023,35.82,32.78,33.96060742173195,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Aceh Utara | Aceh,Aceh,2021,2023,32.98,30.53,32.274115414097416,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bener Meriah | Aceh,Aceh,2021,2023,33.31,32.22,32.969252298775764,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bireuen | Aceh,Aceh,2021,2023,34.08,31.18,32.365452855947254,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Gayo Lues | Aceh,Aceh,2021,2023,34.27,30.75,32.523613285851056,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Nagan Raya | Aceh,Aceh,2021,2023,32.88,29.7,31.712092205123554,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pidie | Aceh,Aceh,2021,2023,35.04,33.5,33.591279387308745,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pidie Jaya | Aceh,Aceh,2021,2023,32.07,29.08,31.04556354910519,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Simeulue | Aceh,Aceh,2021,2023,35.28,31.31,33.803972490077165,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Banda Aceh | Aceh,Aceh,2021,2023,31.09,29.24,29.938538379208577,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Langsa | Aceh,Aceh,2021,2023,30.91,27.62,29.728557604691854,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Lhokseumawe | Aceh,Aceh,2021,2023,31.97,28.98,30.398238666652173,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Sabang | Aceh,Aceh,2021,2023,30.36,28.9,29.535654599848723,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Subulussalam | Aceh,Aceh,2021,2023,28.52,27.7,27.707869441651116,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Asahan | Sumatera Utara,Sumatera Utara,2021,2023,28.12,27.12,27.800368426875515,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Batu Bara | Sumatera Utara,Sumatera Utara,2021,2023,30.64,27.57,30.425918064115727,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Dairi | Sumatera Utara,Sumatera Utara,2021,2023,31.31,29.0,30.167504545267324,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Deli Serdang | Sumatera Utara,Sumatera Utara,2021,2023,30.31,27.48,29.592758366601693,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Humbang Hasundutan | Sumatera Utara,Sumatera Utara,2021,2023,31.14,29.01,30.079733728832878,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Karo | Sumatera Utara,Sumatera Utara,2021,2023,30.89,28.64,29.69308556071301,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Labuhanbatu | Sumatera Utara,Sumatera Utara,2021,2023,29.64,28.45,29.097945191717404,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Labuhanbatu Selatan | Sumatera Utara,Sumatera Utara,2021,2023,30.44,27.91,29.449988464644083,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Labuhanbatu Utara | Sumatera Utara,Sumatera Utara,2021,2023,30.91,28.16,29.848558080414772,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Langkat | Sumatera Utara,Sumatera Utara,2021,2023,29.56,28.06,29.180407832056595,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Mandailing Natal | Sumatera Utara,Sumatera Utara,2021,2023,31.24,29.07,30.798360351868943,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Nias | Sumatera Utara,Sumatera Utara,2021,2023,28.28,27.08,27.77096502713918,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Nias Barat | Sumatera Utara,Sumatera Utara,2021,2023,31.59,30.2,31.097981866895154,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Nias Selatan | Sumatera Utara,Sumatera Utara,2021,2023,29.28,28.41,29.169736663508775,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Nias Utara | Sumatera Utara,Sumatera Utara,2021,2023,30.64,29.32,29.971480388274397,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Padang Lawas | Sumatera Utara,Sumatera Utara,2021,2023,30.97,28.58,30.15220900514092,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Padang Lawas Utara | Sumatera Utara,Sumatera Utara,2021,2023,30.17,27.45,28.777822063371445,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pakpak Bharat | Sumatera Utara,Sumatera Utara,2021,2023,29.85,26.44,29.05328590031408,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Samosir | Sumatera Utara,Sumatera Utara,2021,2023,30.81,27.39,30.15521442954043,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Serdang Bedagai | Sumatera Utara,Sumatera Utara,2021,2023,28.69,26.69,28.166547681519177,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Simalungun | Sumatera Utara,Sumatera Utara,2021,2023,28.56,26.23,27.700207194926598,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tapanuli Selatan | Sumatera Utara,Sumatera Utara,2021,2023,30.74,29.71,30.424171011038588,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tapanuli Tengah | Sumatera Utara,Sumatera Utara,2021,2023,31.39,28.57,30.64860693440757,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tapanuli Utara | Sumatera Utara,Sumatera Utara,2021,2023,31.11,29.01,29.94388876077607,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Toba | Sumatera Utara,Sumatera Utara,2021,2023,30.93,29.61,30.422250280533362,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Binjai | Sumatera Utara,Sumatera Utara,2021,2023,26.57,23.72,25.947491113086837,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Gunungsitoli | Sumatera Utara,Sumatera Utara,2021,2023,26.4,24.61,26.06485726477557,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Medan | Sumatera Utara,Sumatera Utara,2021,2023,26.67,24.13,26.51461082118946,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Padang Sidempuan | Sumatera Utara,Sumatera Utara,2021,2023,25.3,25.0,24.97202093082208,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Pematangsiantar | Sumatera Utara,Sumatera Utara,2021,2023,26.56,23.52,26.060789172586603,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Sibolga | Sumatera Utara,Sumatera Utara,2021,2023,26.79,25.34,26.198892085926154,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Tanjungbalai | Sumatera Utara,Sumatera Utara,2021,2023,25.43,24.81,25.647778738034468,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Tebing Tinggi | Sumatera Utara,Sumatera Utara,2021,2023,26.06,23.82,25.086436508922827,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Agam | Sumatera Barat,Sumatera Barat,2021,2023,28.26,27.54,28.529593308672077,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Dharmasraya | Sumatera Barat,Sumatera Barat,2021,2023,25.95,24.03,26.183908265773297,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kepulauan Mentawai | Sumatera Barat,Sumatera Barat,2021,2023,28.25,25.58,28.055990234879413,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lima Puluh Kota | Sumatera Barat,Sumatera Barat,2021,2023,27.91,26.88,28.100258851278756,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Padang Pariaman | Sumatera Barat,Sumatera Barat,2021,2023,28.56,26.03,28.364391228743738,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pasaman | Sumatera Barat,Sumatera Barat,2021,2023,28.77,26.56,28.898594961930826,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pasaman Barat | Sumatera Barat,Sumatera Barat,2021,2023,29.16,25.05,28.683181199193132,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pesisir Selatan | Sumatera Barat,Sumatera Barat,2021,2023,26.31,24.32,26.13206665813794,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sijunjung | Sumatera Barat,Sumatera Barat,2021,2023,28.25,26.67,28.429403562434448,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Solok | Sumatera Barat,Sumatera Barat,2021,2023,26.17,24.88,26.595060735375753,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Solok Selatan | Sumatera Barat,Sumatera Barat,2021,2023,27.91,25.08,27.663214035766103,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tanah Datar | Sumatera Barat,Sumatera Barat,2021,2023,28.54,26.07,28.23546421717058,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Bukittinggi | Sumatera Barat,Sumatera Barat,2021,2023,25.55,23.71,24.867106830701083,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Padang | Sumatera Barat,Sumatera Barat,2021,2023,26.3,24.45,26.249490425738188,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Padang Panjang | Sumatera Barat,Sumatera Barat,2021,2023,25.79,22.35,25.394084694107942,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Pariaman | Sumatera Barat,Sumatera Barat,2021,2023,23.58,22.35,23.601246634144452,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Payakumbuh | Sumatera Barat,Sumatera Barat,2021,2023,24.42,21.78,24.6440511732647,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Sawahlunto | Sumatera Barat,Sumatera Barat,2021,2023,24.4,23.22,24.49918965911971,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Solok | Sumatera Barat,Sumatera Barat,2021,2023,23.94,23.1,23.815653535834922,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bengkalis | Riau,Riau,2021,2023,25.04,24.77,25.41825006410522,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Indragiri Hilir | Riau,Riau,2021,2023,23.75,22.41,23.842161749632645,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Indragiri Hulu | Riau,Riau,2021,2023,25.89,23.58,25.099128304838267,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kampar | Riau,Riau,2021,2023,25.34,25.01,25.04685719706321,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kepulauan Meranti | Riau,Riau,2021,2023,25.15,23.64,25.14517551670415,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kuantan Singingi | Riau,Riau,2021,2023,24.55,22.87,24.284584468249165,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pelalawan | Riau,Riau,2021,2023,23.93,22.29,23.72904550923662,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Rokan Hilir | Riau,Riau,2021,2023,27.01,24.66,26.617590117448806,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Rokan Hulu | Riau,Riau,2021,2023,25.08,24.39,25.022121645937315,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Siak | Riau,Riau,2021,2023,24.69,23.14,24.49804296729705,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Dumai | Riau,Riau,2021,2023,23.97,21.48,23.201340554056742,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Pekanbaru | Riau,Riau,2021,2023,23.49,22.33,23.43485695346196,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Batanghari | Jambi,Jambi,2021,2023,30.65,28.27,30.051153000318042,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bungo | Jambi,Jambi,2021,2023,28.06,26.91,27.614214780397443,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kerinci | Jambi,Jambi,2021,2023,31.61,27.7,30.455645292253347,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Merangin | Jambi,Jambi,2021,2023,27.57,27.57,27.812347398779586,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Muaro Jambi | Jambi,Jambi,2021,2023,30.05,28.36,29.92957720366457,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sarolangun | Jambi,Jambi,2021,2023,27.19,27.04,27.294168698058737,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tanjung Jabung Barat | Jambi,Jambi,2021,2023,30.28,27.34,29.056682897166368,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tanjung Jabung Timur | Jambi,Jambi,2021,2023,29.11,27.34,28.43184232789763,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tebo | Jambi,Jambi,2021,2023,29.78,26.7,28.587299946511603,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Jambi | Jambi,Jambi,2021,2023,25.66,24.15,24.908672779815273,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Sungai Penuh | Jambi,Jambi,2021,2023,26.93,25.19,26.092559992401696,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Banyuasin | Sumatera Selatan,Sumatera Selatan,2021,2023,27.32,26.5,27.599601613468966,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Empat Lawang | Sumatera Selatan,Sumatera Selatan,2021,2023,29.28,27.41,28.59470364418427,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lahat | Sumatera Selatan,Sumatera Selatan,2021,2023,29.13,26.79,28.50376932940972,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Muara Enim | Sumatera Selatan,Sumatera Selatan,2021,2023,30.22,28.36,29.935668178439315,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Musi Banyuasin | Sumatera Selatan,Sumatera Selatan,2021,2023,31.69,29.69,30.94456747890009,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Musi Rawas | Sumatera Selatan,Sumatera Selatan,2021,2023,30.15,28.68,30.115774247048147,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Musi Rawas Utara | Sumatera Selatan,Sumatera Selatan,2021,2023,28.44,26.56,27.894817396711943,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Ogan Ilir | Sumatera Selatan,Sumatera Selatan,2021,2023,30.61,28.39,30.034444205993065,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Ogan Komering Ilir | Sumatera Selatan,Sumatera Selatan,2021,2023,29.69,28.52,29.559109433354674,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Ogan Komering Ulu | Sumatera Selatan,Sumatera Selatan,2021,2023,29.11,25.12,28.674827458110958,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Ogan Komering Ulu Selatan | Sumatera Selatan,Sumatera Selatan,2021,2023,29.75,27.49,29.282010945398213,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Ogan Komering Ulu Timur | Sumatera Selatan,Sumatera Selatan,2021,2023,29.04,26.62,28.837731139115235,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Penukal Abab Lematang Ilir | Sumatera Selatan,Sumatera Selatan,2021,2023,30.44,28.64,29.651206835937913,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Lubuklinggau | Sumatera Selatan,Sumatera Selatan,2021,2023,27.57,25.75,26.90510347411611,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Pagar Alam | Sumatera Selatan,Sumatera Selatan,2021,2023,28.64,25.56,27.396518161822147,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Palembang | Sumatera Selatan,Sumatera Selatan,2021,2023,26.24,25.31,26.32615038654519,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Prabumulih | Sumatera Selatan,Sumatera Selatan,2021,2023,26.6,24.9,26.084387015070043,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bengkulu Selatan | Bengkulu,Bengkulu,2021,2023,29.5,26.5,28.501903282732464,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bengkulu Tengah | Bengkulu,Bengkulu,2021,2023,27.55,27.44,26.824845709122787,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bengkulu Utara | Bengkulu,Bengkulu,2021,2023,27.84,26.96,27.391887748388967,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kaur | Bengkulu,Bengkulu,2021,2023,28.03,27.35,27.78071160292373,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kepahiang | Bengkulu,Bengkulu,2021,2023,28.7,25.54,28.034050508996298,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lebong | Bengkulu,Bengkulu,2021,2023,30.13,27.89,28.988105894023793,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Mukomuko | Bengkulu,Bengkulu,2021,2023,27.14,24.67,26.291012151374748,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Rejang Lebong | Bengkulu,Bengkulu,2021,2023,28.56,26.61,27.92667137145019,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Seluma | Bengkulu,Bengkulu,2021,2023,30.76,28.53,30.11070551955631,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Bengkulu | Bengkulu,Bengkulu,2021,2023,28.09,24.37,27.138437532130272,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lampung Barat | Lampung,Lampung,2021,2023,27.35,25.15,27.969301707868624,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lampung Selatan | Lampung,Lampung,2021,2023,27.75,25.7,27.920324237585657,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lampung Tengah | Lampung,Lampung,2021,2023,29.28,27.04,28.51865895181263,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lampung Timur | Lampung,Lampung,2021,2023,27.72,25.5,27.752625770700117,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lampung Utara | Lampung,Lampung,2021,2023,27.34,25.28,27.803732907643987,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Mesuji | Lampung,Lampung,2021,2023,27.66,26.25,27.298016039426056,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pesawaran | Lampung,Lampung,2021,2023,28.18,26.26,27.90198358430721,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pesisir Barat | Lampung,Lampung,2021,2023,27.32,26.23,27.907229429017676,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pringsewu | Lampung,Lampung,2021,2023,27.42,24.53,27.160470104447185,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tanggamus | Lampung,Lampung,2021,2023,25.9,23.93,25.722076164625683,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tulang Bawang | Lampung,Lampung,2021,2023,28.08,25.52,27.98277714580157,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tulang Bawang Barat | Lampung,Lampung,2021,2023,27.99,27.69,28.089505666358768,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Way Kanan | Lampung,Lampung,2021,2023,27.8,25.23,27.561383461890937,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Bandar Lampung | Lampung,Lampung,2021,2023,23.57,22.64,23.972854999273903,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Metro | Lampung,Lampung,2021,2023,23.9,21.7,23.29727411211174,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bangka | Bangka Belitung,Bangka Belitung,2021,2023,23.75,22.01,23.14844233672374,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bangka Barat | Bangka Belitung,Bangka Belitung,2021,2023,24.29,22.43,23.422793718592025,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bangka Selatan | Bangka Belitung,Bangka Belitung,2021,2023,24.58,21.49,23.05853933131353,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bangka Tengah | Bangka Belitung,Bangka Belitung,2021,2023,23.91,22.65,23.066060353067694,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Belitung | Bangka Belitung,Bangka Belitung,2021,2023,24.92,21.97,24.29537497286576,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Belitung Timur | Bangka Belitung,Bangka Belitung,2021,2023,25.28,23.31,24.60722770308044,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Pangkalpinang | Bangka Belitung,Bangka Belitung,2021,2023,22.71,21.3,21.598774296281434,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bintan | Kepulauan Riau,Kepulauan Riau,2021,2023,21.22,19.83,20.962511425684802,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Karimun | Kepulauan Riau,Kepulauan Riau,2021,2023,22.99,21.73,22.61724753202283,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kepulauan Anambas | Kepulauan Riau,Kepulauan Riau,2021,2023,23.04,21.6,22.304238795775966,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lingga | Kepulauan Riau,Kepulauan Riau,2021,2023,21.88,20.65,21.255818165812357,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Natuna | Kepulauan Riau,Kepulauan Riau,2021,2023,22.45,20.0,21.891397537325386,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Batam | Kepulauan Riau,Kepulauan Riau,2021,2023,19.64,18.08,18.996536170605765,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Tanjungpinang | Kepulauan Riau,Kepulauan Riau,2021,2023,19.05,18.83,18.70474012429969,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kepulauan Seribu | DKI Jakarta,DKI Jakarta,2021,2023,16.73,14.8,16.509250218588242,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Jakarta Barat | DKI Jakarta,DKI Jakarta,2021,2023,13.8,12.84,14.166172892991298,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Jakarta Pusat | DKI Jakarta,DKI Jakarta,2021,2023,14.34,12.52,14.774923439830348,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Jakarta Selatan | DKI Jakarta,DKI Jakarta,2021,2023,14.36,13.74,15.058168714769094,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Jakarta Timur | DKI Jakarta,DKI Jakarta,2021,2023,14.67,13.22,14.688516780837887,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Jakarta Utara | DKI Jakarta,DKI Jakarta,2021,2023,14.33,12.81,14.529964608321297,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bandung | Jawa Barat,Jawa Barat,2021,2023,28.13,26.38,28.12277014531872,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bandung Barat | Jawa Barat,Jawa Barat,2021,2023,26.62,24.89,26.735839959347423,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bekasi | Jawa Barat,Jawa Barat,2021,2023,30.6,28.4,29.527138029587174,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bogor | Jawa Barat,Jawa Barat,2021,2023,28.68,27.09,28.463691628085506,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Ciamis | Jawa Barat,Jawa Barat,2021,2023,29.93,27.41,29.833328272497997,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Cianjur | Jawa Barat,Jawa Barat,2021,2023,29.27,27.01,28.773994314097763,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Cirebon | Jawa Barat,Jawa Barat,2021,2023,28.78,26.33,28.485794521962006,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Garut | Jawa Barat,Jawa Barat,2021,2023,29.36,27.11,29.03659593742496,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Indramayu | Jawa Barat,Jawa Barat,2021,2023,28.79,26.51,27.778589673846795,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Karawang | Jawa Barat,Jawa Barat,2021,2023,28.04,26.38,27.609575957062933,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kuningan | Jawa Barat,Jawa Barat,2021,2023,27.75,27.25,27.64901841864687,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Majalengka | Jawa Barat,Jawa Barat,2021,2023,29.47,25.84,28.893496856444667,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pangandaran | Jawa Barat,Jawa Barat,2021,2023,29.78,28.35,29.957804359289337,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Purwakarta | Jawa Barat,Jawa Barat,2021,2023,27.7,25.98,27.5079886891791,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Subang | Jawa Barat,Jawa Barat,2021,2023,27.14,26.66,26.96382723363331,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sukabumi | Jawa Barat,Jawa Barat,2021,2023,31.31,27.52,30.186435803150925,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sumedang | Jawa Barat,Jawa Barat,2021,2023,29.75,27.34,29.752713819211078,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tasikmalaya | Jawa Barat,Jawa Barat,2021,2023,28.96,28.4,29.133525738705785,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Bandung | Jawa Barat,Jawa Barat,2021,2023,26.63,25.1,26.721489825637747,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Banjar | Jawa Barat,Jawa Barat,2021,2023,27.43,26.07,27.248013442903655,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Bekasi | Jawa Barat,Jawa Barat,2021,2023,25.32,23.78,25.151140976184024,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Bogor | Jawa Barat,Jawa Barat,2021,2023,26.59,23.7,25.59103378385406,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Cimahi | Jawa Barat,Jawa Barat,2021,2023,24.62,23.07,24.475653274587362,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Cirebon | Jawa Barat,Jawa Barat,2021,2023,24.54,22.53,24.5085981915592,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Depok | Jawa Barat,Jawa Barat,2021,2023,26.79,24.31,26.120945132282053,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Sukabumi | Jawa Barat,Jawa Barat,2021,2023,24.28,23.28,24.07660537457305,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Tasikmalaya | Jawa Barat,Jawa Barat,2021,2023,27.19,25.14,26.80404447590221,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Banjarnegara | Jawa Tengah,Jawa Tengah,2021,2023,27.64,24.08,26.80072305491213,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Banyumas | Jawa Tengah,Jawa Tengah,2021,2023,27.65,25.45,26.994824458550635,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Batang | Jawa Tengah,Jawa Tengah,2021,2023,27.56,25.82,26.698113771819617,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Blora | Jawa Tengah,Jawa Tengah,2021,2023,28.31,27.01,27.94178204037389,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Boyolali | Jawa Tengah,Jawa Tengah,2021,2023,29.07,25.36,28.30838603866857,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Brebes | Jawa Tengah,Jawa Tengah,2021,2023,26.68,24.58,25.46566494889148,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Cilacap | Jawa Tengah,Jawa Tengah,2021,2023,26.29,24.14,25.93222369073168,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Demak | Jawa Tengah,Jawa Tengah,2021,2023,26.62,26.42,25.898782443889026,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Grobogan | Jawa Tengah,Jawa Tengah,2021,2023,28.72,25.85,27.638190880321552,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Jepara | Jawa Tengah,Jawa Tengah,2021,2023,27.03,25.07,25.920128644996282,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Karanganyar | Jawa Tengah,Jawa Tengah,2021,2023,29.55,27.47,28.665694036351965,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kebumen | Jawa Tengah,Jawa Tengah,2021,2023,26.48,23.96,25.758015074178225,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kendal | Jawa Tengah,Jawa Tengah,2021,2023,27.69,24.67,26.47225915954551,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Klaten | Jawa Tengah,Jawa Tengah,2021,2023,27.02,25.41,25.65247041977292,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kudus | Jawa Tengah,Jawa Tengah,2021,2023,27.34,23.73,26.21878826945023,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Magelang | Jawa Tengah,Jawa Tengah,2021,2023,28.8,26.54,27.56021912551679,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pati | Jawa Tengah,Jawa Tengah,2021,2023,27.59,26.46,27.14568390905863,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pekalongan | Jawa Tengah,Jawa Tengah,2021,2023,29.47,26.37,28.235865857759475,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pemalang | Jawa Tengah,Jawa Tengah,2021,2023,27.52,24.14,26.344198917382748,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Purbalingga | Jawa Tengah,Jawa Tengah,2021,2023,26.69,26.57,25.649000417752816,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Purworejo | Jawa Tengah,Jawa Tengah,2021,2023,27.39,24.87,25.869316249949694,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Rembang | Jawa Tengah,Jawa Tengah,2021,2023,27.18,24.92,26.03650626558007,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Semarang | Jawa Tengah,Jawa Tengah,2021,2023,29.48,26.53,28.107350029744115,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sragen | Jawa Tengah,Jawa Tengah,2021,2023,28.19,25.21,27.283610974135485,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sukoharjo | Jawa Tengah,Jawa Tengah,2021,2023,28.27,27.94,27.036467810034694,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tegal | Jawa Tengah,Jawa Tengah,2021,2023,26.02,25.53,25.07074377979592,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Temanggung | Jawa Tengah,Jawa Tengah,2021,2023,27.46,25.64,27.08928969092057,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Wonogiri | Jawa Tengah,Jawa Tengah,2021,2023,27.37,27.23,27.13540629660711,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Wonosobo | Jawa Tengah,Jawa Tengah,2021,2023,26.08,25.5,25.74629057015916,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Magelang | Jawa Tengah,Jawa Tengah,2021,2023,25.37,24.03,24.94690486768707,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Pekalongan | Jawa Tengah,Jawa Tengah,2021,2023,24.34,24.21,23.380651025031298,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Salatiga | Jawa Tengah,Jawa Tengah,2021,2023,25.17,22.67,24.085360823616387,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Semarang | Jawa Tengah,Jawa Tengah,2021,2023,25.18,23.35,24.147691166045178,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Surakarta | Jawa Tengah,Jawa Tengah,2021,2023,24.07,22.38,23.59182128282692,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Tegal | Jawa Tengah,Jawa Tengah,2021,2023,24.47,22.29,24.053801044177177,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bantul | DI Yogyakarta,DI Yogyakarta,2021,2023,17.75,16.47,17.614523416970428,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Gunungkidul | DI Yogyakarta,DI Yogyakarta,2021,2023,17.97,16.55,17.14900495679483,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kulon Progo | DI Yogyakarta,DI Yogyakarta,2021,2023,18.89,17.3,17.97881146436708,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sleman | DI Yogyakarta,DI Yogyakarta,2021,2023,18.9,17.43,17.809265057091878,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Yogyakarta | DI Yogyakarta,DI Yogyakarta,2021,2023,15.04,14.37,14.828805136816621,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bangkalan | Jawa Timur,Jawa Timur,2021,2023,26.49,23.42,26.10126696276332,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Banyuwangi | Jawa Timur,Jawa Timur,2021,2023,23.83,23.62,23.822228487727216,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Blitar | Jawa Timur,Jawa Timur,2021,2023,25.08,23.91,24.85018214208557,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bojonegoro | Jawa Timur,Jawa Timur,2021,2023,23.42,23.31,23.30795819800017,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bondowoso | Jawa Timur,Jawa Timur,2021,2023,25.17,23.46,25.558769838930782,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Gresik | Jawa Timur,Jawa Timur,2021,2023,24.27,22.91,24.169851693041636,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Jember | Jawa Timur,Jawa Timur,2021,2023,24.26,21.79,23.66147370626366,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Jombang | Jawa Timur,Jawa Timur,2021,2023,24.96,22.83,24.89691995233044,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kediri | Jawa Timur,Jawa Timur,2021,2023,24.65,22.53,24.402886201935686,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lamongan | Jawa Timur,Jawa Timur,2021,2023,23.02,22.42,23.246637629602475,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lumajang | Jawa Timur,Jawa Timur,2021,2023,23.37,22.85,23.09061434962388,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Madiun | Jawa Timur,Jawa Timur,2021,2023,25.27,23.76,25.12444142149857,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Magetan | Jawa Timur,Jawa Timur,2021,2023,25.5,23.23,25.55685335821183,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Malang | Jawa Timur,Jawa Timur,2021,2023,25.34,23.39,24.727226842560942,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Mojokerto | Jawa Timur,Jawa Timur,2021,2023,24.71,23.13,24.393487348412187,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Nganjuk | Jawa Timur,Jawa Timur,2021,2023,24.54,22.59,24.835562530580113,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Ngawi | Jawa Timur,Jawa Timur,2021,2023,24.19,23.03,24.650079425975644,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pacitan | Jawa Timur,Jawa Timur,2021,2023,24.26,21.6,24.40662576045679,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pamekasan | Jawa Timur,Jawa Timur,2021,2023,26.27,23.98,25.842219078829867,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pasuruan | Jawa Timur,Jawa Timur,2021,2023,24.77,23.78,24.71441395656588,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Ponorogo | Jawa Timur,Jawa Timur,2021,2023,26.59,23.04,26.162335611351224,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Probolinggo | Jawa Timur,Jawa Timur,2021,2023,26.16,24.02,25.254201439019884,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sampang | Jawa Timur,Jawa Timur,2021,2023,24.05,22.07,23.532415121792248,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sidoarjo | Jawa Timur,Jawa Timur,2021,2023,24.49,21.38,24.26339259404806,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Situbondo | Jawa Timur,Jawa Timur,2021,2023,25.16,23.06,24.852316188045265,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sumenep | Jawa Timur,Jawa Timur,2021,2023,23.92,23.25,24.233962285885283,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Trenggalek | Jawa Timur,Jawa Timur,2021,2023,25.06,23.58,23.951310817742247,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tuban | Jawa Timur,Jawa Timur,2021,2023,24.27,22.89,24.045597272065514,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tulungagung | Jawa Timur,Jawa Timur,2021,2023,26.05,23.99,25.649891115209037,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Batu | Jawa Timur,Jawa Timur,2021,2023,22.29,20.9,22.044624865893418,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Blitar | Jawa Timur,Jawa Timur,2021,2023,22.43,19.86,21.947648901838622,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Kediri | Jawa Timur,Jawa Timur,2021,2023,21.4,20.92,21.206597718621794,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Madiun | Jawa Timur,Jawa Timur,2021,2023,22.11,20.17,22.41376548288882,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Malang | Jawa Timur,Jawa Timur,2021,2023,22.97,20.85,22.813286890445724,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Mojokerto | Jawa Timur,Jawa Timur,2021,2023,22.52,21.07,22.241043454670482,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Pasuruan | Jawa Timur,Jawa Timur,2021,2023,22.25,21.17,21.905735562384262,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Probolinggo | Jawa Timur,Jawa Timur,2021,2023,21.11,20.24,21.255928543656715,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Surabaya | Jawa Timur,Jawa Timur,2021,2023,22.75,21.53,22.203759094049037,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lebak | Banten,Banten,2021,2023,25.59,23.56,25.459375633502244,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pandeglang | Banten,Banten,2021,2023,26.02,23.84,25.831295376722366,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Serang | Banten,Banten,2021,2023,25.65,24.13,25.8169570889115,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tangerang | Banten,Banten,2021,2023,26.03,25.55,26.420498694066076,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Cilegon | Banten,Banten,2021,2023,23.47,20.82,23.37053858005865,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Serang | Banten,Banten,2021,2023,21.32,19.93,21.7809828125794,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Tangerang | Banten,Banten,2021,2023,24.25,21.46,24.027315772462376,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Tangerang Selatan | Banten,Banten,2021,2023,24.18,21.26,23.991807872294856,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Badung | Bali,Bali,2021,2023,21.05,19.02,20.683582446855148,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bangli | Bali,Bali,2021,2023,21.69,19.78,20.753105816844702,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Buleleng | Bali,Bali,2021,2023,19.23,17.89,19.780581808688112,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Gianyar | Bali,Bali,2021,2023,20.83,18.63,20.80190481717228,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Jembrana | Bali,Bali,2021,2023,19.91,18.35,19.9797713114457,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Karangasem | Bali,Bali,2021,2023,20.17,19.53,20.292425847884914,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Klungkung | Bali,Bali,2021,2023,21.61,20.28,21.064909901816158,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tabanan | Bali,Bali,2021,2023,19.53,19.08,20.005129414015947,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Denpasar | Bali,Bali,2021,2023,17.67,17.46,17.948298836920834,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bima | Nusa Tenggara Barat,Nusa Tenggara Barat,2021,2023,32.91,32.15,32.798649651784075,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Dompu | Nusa Tenggara Barat,Nusa Tenggara Barat,2021,2023,33.22,30.08,32.86737255709995,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lombok Barat | Nusa Tenggara Barat,Nusa Tenggara Barat,2021,2023,35.05,32.92,34.51169720612437,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lombok Tengah | Nusa Tenggara Barat,Nusa Tenggara Barat,2021,2023,35.92,32.81,34.74275156025584,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lombok Timur | Nusa Tenggara Barat,Nusa Tenggara Barat,2021,2023,32.4,30.82,32.43918503666689,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lombok Utara | Nusa Tenggara Barat,Nusa Tenggara Barat,2021,2023,32.95,32.09,32.85522024362113,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sumbawa | Nusa Tenggara Barat,Nusa Tenggara Barat,2021,2023,37.26,34.18,36.29265708219127,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sumbawa Barat | Nusa Tenggara Barat,Nusa Tenggara Barat,2021,2023,34.79,32.4,34.81873772492983,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Bima | Nusa Tenggara Barat,Nusa Tenggara Barat,2021,2023,32.45,29.54,31.652867127818,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Mataram | Nusa Tenggara Barat,Nusa Tenggara Barat,2021,2023,30.93,30.13,30.623764892550092,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Alor | Nusa Tenggara Timur,Nusa Tenggara Timur,2021,2023,43.24,39.81,42.332045010859446,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Belu | Nusa Tenggara Timur,Nusa Tenggara Timur,2021,2023,42.54,38.34,41.037070470482384,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Ende | Nusa Tenggara Timur,Nusa Tenggara Timur,2021,2023,39.92,36.75,38.86199220186112,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Flores Timur | Nusa Tenggara Timur,Nusa Tenggara Timur,2021,2023,42.13,39.91,41.337484410335236,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kupang | Nusa Tenggara Timur,Nusa Tenggara Timur,2021,2023,38.8,37.5,38.51960012393601,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lembata | Nusa Tenggara Timur,Nusa Tenggara Timur,2021,2023,40.24,38.54,39.76712379292439,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Malaka | Nusa Tenggara Timur,Nusa Tenggara Timur,2021,2023,43.89,38.37,42.550493716864835,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Manggarai | Nusa Tenggara Timur,Nusa Tenggara Timur,2021,2023,39.95,39.42,39.84186033143692,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Manggarai Barat | Nusa Tenggara Timur,Nusa Tenggara Timur,2021,2023,42.21,38.9,40.81498119419821,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Manggarai Timur | Nusa Tenggara Timur,Nusa Tenggara Timur,2021,2023,37.58,36.1,36.98870700998968,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Nagekeo | Nusa Tenggara Timur,Nusa Tenggara Timur,2021,2023,43.38,39.72,41.801012009523994,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Ngada | Nusa Tenggara Timur,Nusa Tenggara Timur,2021,2023,39.31,37.22,38.679329330116474,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Rote Ndao | Nusa Tenggara Timur,Nusa Tenggara Timur,2021,2023,41.46,39.4,40.222955653046526,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sabu Raijua | Nusa Tenggara Timur,Nusa Tenggara Timur,2021,2023,41.45,41.25,40.81714485862625,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sikka | Nusa Tenggara Timur,Nusa Tenggara Timur,2021,2023,43.92,38.18,42.82339931213979,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sumba Barat | Nusa Tenggara Timur,Nusa Tenggara Timur,2021,2023,40.24,38.27,39.55262830087271,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sumba Barat Daya | Nusa Tenggara Timur,Nusa Tenggara Timur,2021,2023,42.34,36.81,40.4037858366364,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sumba Tengah | Nusa Tenggara Timur,Nusa Tenggara Timur,2021,2023,40.56,39.11,40.34329244914471,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sumba Timur | Nusa Tenggara Timur,Nusa Tenggara Timur,2021,2023,42.88,38.11,41.571049453549655,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Timor Tengah Selatan | Nusa Tenggara Timur,Nusa Tenggara Timur,2021,2023,38.37,36.57,38.11462892064451,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Timor Tengah Utara | Nusa Tenggara Timur,Nusa Tenggara Timur,2021,2023,40.15,37.86,39.141591494076245,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Kupang | Nusa Tenggara Timur,Nusa Tenggara Timur,2021,2023,37.88,35.03,36.66666251547051,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bengkayang | Kalimantan Barat,Kalimantan Barat,2021,2023,30.54,29.84,30.464823946046018,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kapuas Hulu | Kalimantan Barat,Kalimantan Barat,2021,2023,33.72,29.28,33.39145724413506,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kayong Utara | Kalimantan Barat,Kalimantan Barat,2021,2023,32.03,29.04,31.71835368373312,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Ketapang | Kalimantan Barat,Kalimantan Barat,2021,2023,30.72,27.21,30.5590078161506,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kubu Raya | Kalimantan Barat,Kalimantan Barat,2021,2023,32.56,28.73,32.17790124045007,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Landak | Kalimantan Barat,Kalimantan Barat,2021,2023,32.13,30.08,31.912525342367548,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Melawi | Kalimantan Barat,Kalimantan Barat,2021,2023,31.37,29.02,30.83299931831039,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Mempawah | Kalimantan Barat,Kalimantan Barat,2021,2023,33.05,30.19,32.241275560302775,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sambas | Kalimantan Barat,Kalimantan Barat,2021,2023,31.5,28.91,31.042252371296033,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sanggau | Kalimantan Barat,Kalimantan Barat,2021,2023,30.27,28.75,30.347336343914538,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sekadau | Kalimantan Barat,Kalimantan Barat,2021,2023,29.12,27.27,28.803698019467294,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sintang | Kalimantan Barat,Kalimantan Barat,2021,2023,32.98,30.82,33.05083182897534,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Pontianak | Kalimantan Barat,Kalimantan Barat,2021,2023,28.18,26.06,27.635177268386787,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Singkawang | Kalimantan Barat,Kalimantan Barat,2021,2023,27.74,27.58,28.506072674216878,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Barito Selatan | Kalimantan Tengah,Kalimantan Tengah,2021,2023,29.97,28.12,29.77399983054812,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Barito Timur | Kalimantan Tengah,Kalimantan Tengah,2021,2023,31.09,28.51,30.59094199844455,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Barito Utara | Kalimantan Tengah,Kalimantan Tengah,2021,2023,29.81,27.43,29.935534201190837,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Gunung Mas | Kalimantan Tengah,Kalimantan Tengah,2021,2023,31.04,27.92,31.263262176743957,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kapuas | Kalimantan Tengah,Kalimantan Tengah,2021,2023,29.48,28.71,29.748233938524315,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Katingan | Kalimantan Tengah,Kalimantan Tengah,2021,2023,29.18,27.55,29.567963216069334,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kotawaringin Barat | Kalimantan Tengah,Kalimantan Tengah,2021,2023,28.68,27.57,28.74976027794821,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kotawaringin Timur | Kalimantan Tengah,Kalimantan Tengah,2021,2023,29.07,27.01,29.285052193613748,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lamandau | Kalimantan Tengah,Kalimantan Tengah,2021,2023,31.04,29.62,31.033035220401405,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Murung Raya | Kalimantan Tengah,Kalimantan Tengah,2021,2023,30.65,28.9,30.5205518383265,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pulang Pisau | Kalimantan Tengah,Kalimantan Tengah,2021,2023,31.14,28.17,31.094973739952806,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sukamara | Kalimantan Tengah,Kalimantan Tengah,2021,2023,29.14,27.59,29.180843987183845,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Seruyan | Kalimantan Tengah,Kalimantan Tengah,2021,2023,29.94,26.28,29.544666255269718,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Palangka Raya | Kalimantan Tengah,Kalimantan Tengah,2021,2023,28.84,25.97,28.378758641865122,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Balangan | Kalimantan Selatan,Kalimantan Selatan,2021,2023,30.99,30.18,30.32103736478418,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Banjar | Kalimantan Selatan,Kalimantan Selatan,2021,2023,31.59,29.82,30.948199663579675,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Barito Kuala | Kalimantan Selatan,Kalimantan Selatan,2021,2023,30.18,28.63,29.387621272192654,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Hulu Sungai Selatan | Kalimantan Selatan,Kalimantan Selatan,2021,2023,31.1,28.58,30.1754833478088,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Hulu Sungai Tengah | Kalimantan Selatan,Kalimantan Selatan,2021,2023,30.89,28.18,30.066419729921346,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Hulu Sungai Utara | Kalimantan Selatan,Kalimantan Selatan,2021,2023,33.04,30.63,31.858741861347006,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kotabaru | Kalimantan Selatan,Kalimantan Selatan,2021,2023,32.04,29.01,30.30637446768458,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tabalong | Kalimantan Selatan,Kalimantan Selatan,2021,2023,31.7,27.2,30.66477695402338,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tanah Bumbu | Kalimantan Selatan,Kalimantan Selatan,2021,2023,32.33,30.17,30.754678619381917,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tanah Laut | Kalimantan Selatan,Kalimantan Selatan,2021,2023,34.32,30.71,32.787796574552495,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tapin | Kalimantan Selatan,Kalimantan Selatan,2021,2023,33.2,30.14,32.1363042151879,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Banjarbaru | Kalimantan Selatan,Kalimantan Selatan,2021,2023,30.86,27.67,29.62900708450117,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Banjarmasin | Kalimantan Selatan,Kalimantan Selatan,2021,2023,28.31,26.76,27.829890304122667,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Berau | Kalimantan Timur,Kalimantan Timur,2021,2023,26.68,25.29,25.55910829925138,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kutai Barat | Kalimantan Timur,Kalimantan Timur,2021,2023,25.15,24.37,24.43966224084051,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kutai Kartanegara | Kalimantan Timur,Kalimantan Timur,2021,2023,23.43,22.12,23.879060901501514,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kutai Timur | Kalimantan Timur,Kalimantan Timur,2021,2023,25.56,22.51,24.988440852516245,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Mahakam Ulu | Kalimantan Timur,Kalimantan Timur,2021,2023,23.73,23.4,23.399805474828497,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Paser | Kalimantan Timur,Kalimantan Timur,2021,2023,24.82,24.08,24.533191745516742,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Penajam Paser Utara | Kalimantan Timur,Kalimantan Timur,2021,2023,25.86,23.41,24.78273390928969,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Balikpapan | Kalimantan Timur,Kalimantan Timur,2021,2023,21.55,20.36,21.300447876346034,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Bontang | Kalimantan Timur,Kalimantan Timur,2021,2023,22.99,21.89,23.129542082378443,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Samarinda | Kalimantan Timur,Kalimantan Timur,2021,2023,22.74,21.72,22.31390872865405,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bulungan | Kalimantan Utara,Kalimantan Utara,2021,2023,26.39,24.11,26.151645318400043,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Malinau | Kalimantan Utara,Kalimantan Utara,2021,2023,24.51,22.48,24.53810590655541,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Nunukan | Kalimantan Utara,Kalimantan Utara,2021,2023,28.08,25.05,27.46362200988563,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tana Tidung | Kalimantan Utara,Kalimantan Utara,2021,2023,24.13,23.25,24.30215551894672,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Tarakan | Kalimantan Utara,Kalimantan Utara,2021,2023,23.52,21.12,22.76442540616022,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bolaang Mongondow | Sulawesi Utara,Sulawesi Utara,2021,2023,24.16,22.01,23.54363216552385,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bolaang Mongondow Selatan | Sulawesi Utara,Sulawesi Utara,2021,2023,23.16,22.54,23.094312326520225,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bolaang Mongondow Timur | Sulawesi Utara,Sulawesi Utara,2021,2023,22.37,20.58,22.233233479490547,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bolaang Mongondow Utara | Sulawesi Utara,Sulawesi Utara,2021,2023,23.33,21.51,22.728057822495337,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kepulauan Sangihe | Sulawesi Utara,Sulawesi Utara,2021,2023,22.81,21.14,22.58186847195014,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kepulauan Siau Tagulandang Biaro | Sulawesi Utara,Sulawesi Utara,2021,2023,24.18,21.72,23.301956271250855,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kepulauan Talaud | Sulawesi Utara,Sulawesi Utara,2021,2023,22.09,20.44,21.826543456243876,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Minahasa | Sulawesi Utara,Sulawesi Utara,2021,2023,23.2,22.27,23.14029888237801,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Minahasa Selatan | Sulawesi Utara,Sulawesi Utara,2021,2023,22.59,20.49,22.226511534384095,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Minahasa Tenggara | Sulawesi Utara,Sulawesi Utara,2021,2023,23.03,20.96,22.738366587234697,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Minahasa Utara | Sulawesi Utara,Sulawesi Utara,2021,2023,23.62,21.28,22.87478806242158,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Bitung | Sulawesi Utara,Sulawesi Utara,2021,2023,22.43,20.51,21.816598936399114,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Kotamobagu | Sulawesi Utara,Sulawesi Utara,2021,2023,21.9,20.51,21.469156133898732,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Manado | Sulawesi Utara,Sulawesi Utara,2021,2023,21.27,18.52,20.576667626451844,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Tomohon | Sulawesi Utara,Sulawesi Utara,2021,2023,20.66,18.76,20.008862782937328,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Banggai | Sulawesi Tengah,Sulawesi Tengah,2021,2023,34.18,30.45,33.01807464227228,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Banggai Kepulauan | Sulawesi Tengah,Sulawesi Tengah,2021,2023,30.47,30.15,30.667138856836047,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Banggai Laut | Sulawesi Tengah,Sulawesi Tengah,2021,2023,36.08,32.74,34.994601626029954,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Buol | Sulawesi Tengah,Sulawesi Tengah,2021,2023,34.91,31.41,33.538060146609695,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Donggala | Sulawesi Tengah,Sulawesi Tengah,2021,2023,34.63,30.36,33.53735570586795,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Morowali | Sulawesi Tengah,Sulawesi Tengah,2021,2023,34.17,31.29,33.001313878008624,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Morowali Utara | Sulawesi Tengah,Sulawesi Tengah,2021,2023,34.27,30.82,33.64619178554833,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Parigi Moutong | Sulawesi Tengah,Sulawesi Tengah,2021,2023,31.7,30.65,31.406009822489207,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Poso | Sulawesi Tengah,Sulawesi Tengah,2021,2023,32.28,30.68,32.27545853060359,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sigi | Sulawesi Tengah,Sulawesi Tengah,2021,2023,35.78,32.93,34.731907712944746,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tojo Una-Una | Sulawesi Tengah,Sulawesi Tengah,2021,2023,34.31,32.04,33.28965463245846,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tolitoli | Sulawesi Tengah,Sulawesi Tengah,2021,2023,35.56,31.22,34.43432686940743,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Palu | Sulawesi Tengah,Sulawesi Tengah,2021,2023,30.28,26.6,29.79024152256544,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bantaeng | Sulawesi Selatan,Sulawesi Selatan,2021,2023,29.68,28.46,29.324957471404325,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Barru | Sulawesi Selatan,Sulawesi Selatan,2021,2023,31.95,29.44,30.633113175230076,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bone | Sulawesi Selatan,Sulawesi Selatan,2021,2023,30.99,28.64,30.218374311259595,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bulukumba | Sulawesi Selatan,Sulawesi Selatan,2021,2023,31.5,30.05,31.07744326594741,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Enrekang | Sulawesi Selatan,Sulawesi Selatan,2021,2023,31.12,28.62,30.39625175766505,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Gowa | Sulawesi Selatan,Sulawesi Selatan,2021,2023,33.19,29.62,32.69008470906692,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Jeneponto | Sulawesi Selatan,Sulawesi Selatan,2021,2023,34.7,30.46,33.291851937047696,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kepulauan Selayar | Sulawesi Selatan,Sulawesi Selatan,2021,2023,33.28,30.17,32.42462860180681,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Luwu | Sulawesi Selatan,Sulawesi Selatan,2021,2023,34.17,30.89,32.77731347351331,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Luwu Timur | Sulawesi Selatan,Sulawesi Selatan,2021,2023,31.73,28.35,30.688077921668807,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Luwu Utara | Sulawesi Selatan,Sulawesi Selatan,2021,2023,33.4,29.71,32.474917338068806,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Maros | Sulawesi Selatan,Sulawesi Selatan,2021,2023,30.97,28.02,29.831170345637737,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pangkajene dan Kepulauan | Sulawesi Selatan,Sulawesi Selatan,2021,2023,33.49,29.86,32.59570475874227,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pinrang | Sulawesi Selatan,Sulawesi Selatan,2021,2023,31.89,28.04,30.346885550725997,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sidenreng Rappang | Sulawesi Selatan,Sulawesi Selatan,2021,2023,33.0,29.92,32.86619405320705,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sinjai | Sulawesi Selatan,Sulawesi Selatan,2021,2023,31.97,31.01,31.2651540847342,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Soppeng | Sulawesi Selatan,Sulawesi Selatan,2021,2023,31.92,30.95,31.467899409566808,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Takalar | Sulawesi Selatan,Sulawesi Selatan,2021,2023,31.09,28.61,30.855487673864378,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tana Toraja | Sulawesi Selatan,Sulawesi Selatan,2021,2023,32.92,30.79,31.928694164099742,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Toraja Utara | Sulawesi Selatan,Sulawesi Selatan,2021,2023,31.42,28.06,30.133829575301625,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Wajo | Sulawesi Selatan,Sulawesi Selatan,2021,2023,31.67,29.54,30.637203586413477,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Makassar | Sulawesi Selatan,Sulawesi Selatan,2021,2023,28.72,25.81,28.051090377138898,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Palopo | Sulawesi Selatan,Sulawesi Selatan,2021,2023,27.45,25.13,26.753381763435648,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Parepare | Sulawesi Selatan,Sulawesi Selatan,2021,2023,27.66,24.92,27.16909201169806,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bombana | Sulawesi Tenggara,Sulawesi Tenggara,2021,2023,31.89,29.72,31.895602221366286,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Buton | Sulawesi Tenggara,Sulawesi Tenggara,2021,2023,32.17,29.56,31.258145460637788,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Buton Selatan | Sulawesi Tenggara,Sulawesi Tenggara,2021,2023,29.7,29.32,29.98847891361658,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Buton Tengah | Sulawesi Tenggara,Sulawesi Tenggara,2021,2023,31.79,29.2,31.693716820586012,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Buton Utara | Sulawesi Tenggara,Sulawesi Tenggara,2021,2023,32.28,29.69,31.975693677197356,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kolaka | Sulawesi Tenggara,Sulawesi Tenggara,2021,2023,32.18,30.63,31.718182279611014,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kolaka Timur | Sulawesi Tenggara,Sulawesi Tenggara,2021,2023,30.47,29.19,30.34435588207046,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kolaka Utara | Sulawesi Tenggara,Sulawesi Tenggara,2021,2023,31.3,30.14,31.174977163976283,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Konawe | Sulawesi Tenggara,Sulawesi Tenggara,2021,2023,34.51,31.59,33.96676424297346,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Konawe Kepulauan | Sulawesi Tenggara,Sulawesi Tenggara,2021,2023,31.5,29.7,31.671166799715845,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Konawe Selatan | Sulawesi Tenggara,Sulawesi Tenggara,2021,2023,30.93,28.18,31.25883186748223,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Konawe Utara | Sulawesi Tenggara,Sulawesi Tenggara,2021,2023,31.73,30.73,30.98009042200053,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Muna | Sulawesi Tenggara,Sulawesi Tenggara,2021,2023,33.66,30.93,32.5443107510713,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Muna Barat | Sulawesi Tenggara,Sulawesi Tenggara,2021,2023,29.56,29.15,29.70620163262809,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Wakatobi | Sulawesi Tenggara,Sulawesi Tenggara,2021,2023,32.38,29.31,31.750680435145014,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Baubau | Sulawesi Tenggara,Sulawesi Tenggara,2021,2023,28.2,26.42,27.959863674390693,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Kendari | Sulawesi Tenggara,Sulawesi Tenggara,2021,2023,28.73,27.4,28.455708590356068,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Boalemo | Gorontalo,Gorontalo,2021,2023,34.68,30.85,33.67930136733055,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Bone Bolango | Gorontalo,Gorontalo,2021,2023,32.45,29.43,31.497938782631703,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Gorontalo | Gorontalo,Gorontalo,2021,2023,32.69,29.86,31.934107193396624,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Gorontalo Utara | Gorontalo,Gorontalo,2021,2023,33.19,29.68,32.713772619808104,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pohuwato | Gorontalo,Gorontalo,2021,2023,30.73,27.83,30.662511625109026,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Gorontalo | Gorontalo,Gorontalo,2021,2023,28.03,26.06,27.893598109379347,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Majene | Sulawesi Barat,Sulawesi Barat,2021,2023,38.48,35.22,36.909850338132166,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Mamasa | Sulawesi Barat,Sulawesi Barat,2021,2023,36.35,33.89,35.945667895052914,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Mamuju | Sulawesi Barat,Sulawesi Barat,2021,2023,35.44,33.05,34.71245017821958,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Mamuju Tengah | Sulawesi Barat,Sulawesi Barat,2021,2023,37.01,32.95,35.82815523896741,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pasangkayu | Sulawesi Barat,Sulawesi Barat,2021,2023,36.96,34.1,36.32094673122205,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Polewali Mandar | Sulawesi Barat,Sulawesi Barat,2021,2023,35.04,32.62,34.23885579635274,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Buru | Maluku,Maluku,2021,2023,36.46,32.11,35.66911227036141,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Buru Selatan | Maluku,Maluku,2021,2023,32.23,31.32,32.063171599616,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kepulauan Aru | Maluku,Maluku,2021,2023,34.31,30.5,33.521494608376784,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Maluku Barat Daya | Maluku,Maluku,2021,2023,33.67,31.85,33.89584406525222,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Maluku Tengah | Maluku,Maluku,2021,2023,33.81,31.26,33.267496273691656,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Maluku Tenggara | Maluku,Maluku,2021,2023,33.1,30.86,33.09691826359649,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kepulauan Tanimbar | Maluku,Maluku,2021,2023,34.37,32.3,34.27446260700381,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Seram Bagian Barat | Maluku,Maluku,2021,2023,33.71,30.84,32.84584387673389,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Seram Bagian Timur | Maluku,Maluku,2021,2023,35.91,33.64,35.43798352087654,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Ambon | Maluku,Maluku,2021,2023,33.08,29.08,32.17407685567919,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Tual | Maluku,Maluku,2021,2023,33.04,31.09,32.85509576137355,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Halmahera Barat | Maluku Utara,Maluku Utara,2021,2023,33.45,33.04,33.60255289167991,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Halmahera Selatan | Maluku Utara,Maluku Utara,2021,2023,31.23,30.38,31.072087364851726,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Halmahera Tengah | Maluku Utara,Maluku Utara,2021,2023,35.43,31.36,34.810065210432086,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Halmahera Timur | Maluku Utara,Maluku Utara,2021,2023,33.18,31.59,33.06137515788992,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Halmahera Utara | Maluku Utara,Maluku Utara,2021,2023,33.22,30.93,32.16201498828828,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kepulauan Sula | Maluku Utara,Maluku Utara,2021,2023,33.69,32.21,33.68489906622126,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pulau Morotai | Maluku Utara,Maluku Utara,2021,2023,34.72,31.15,34.44260107157215,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pulau Taliabu | Maluku Utara,Maluku Utara,2021,2023,32.5,31.3,31.916370715577745,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Ternate | Maluku Utara,Maluku Utara,2021,2023,28.51,26.02,28.346812498863628,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Tidore Kepulauan | Maluku Utara,Maluku Utara,2021,2023,28.82,27.5,28.230199386011776,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Fakfak | Papua Barat,Papua Barat,2021,2023,38.26,36.37,37.70327859003371,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kaimana | Papua Barat,Papua Barat,2021,2023,39.53,34.79,38.57471280784159,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Manokwari | Papua Barat,Papua Barat,2021,2023,38.31,33.81,36.88371533535246,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Manokwari Selatan | Papua Barat,Papua Barat,2021,2023,37.86,37.72,37.63523713042757,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pegunungan Arfak | Papua Barat,Papua Barat,2021,2023,36.64,34.66,35.76823106011923,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Teluk Bintuni | Papua Barat,Papua Barat,2021,2023,35.86,33.84,34.94412178460974,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Teluk Wondama | Papua Barat,Papua Barat,2021,2023,38.19,36.19,37.8411292020022,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Biak Numfor | Papua,Papua,2021,2023,44.09,38.21,42.4597674501218,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Jayapura | Papua,Papua,2021,2023,41.22,39.61,40.54486419865148,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Keerom | Papua,Papua,2021,2023,40.43,39.39,38.8375964638382,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Kepulauan Yapen | Papua,Papua,2021,2023,43.63,40.86,42.11597098305229,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Mamberamo Raya | Papua,Papua,2021,2023,41.2,38.58,40.61134735939164,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sarmi | Papua,Papua,2021,2023,41.73,38.15,40.43910783958747,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Supiori | Papua,Papua,2021,2023,41.36,39.64,40.70803245418765,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Waropen | Papua,Papua,2021,2023,42.5,41.34,41.73753068482932,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Jayapura | Papua,Papua,2021,2023,37.38,32.86,36.2727146144623,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Asmat | Papua Selatan,Papua Selatan,2021,2023,40.55,37.34,39.62102300672799,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Boven Digoel | Papua Selatan,Papua Selatan,2021,2023,40.25,40.05,39.9936452088021,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Mappi | Papua Selatan,Papua Selatan,2021,2023,40.99,37.37,39.10890440715642,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Merauke | Papua Selatan,Papua Selatan,2021,2023,38.95,37.05,38.3346563277292,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Deiyai | Papua Tengah,Papua Tengah,2021,2023,42.2,40.67,41.55346559691919,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Dogiyai | Papua Tengah,Papua Tengah,2021,2023,44.43,40.14,42.741294942842174,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Intan Jaya | Papua Tengah,Papua Tengah,2021,2023,40.55,39.42,39.61094483684999,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Mimika | Papua Tengah,Papua Tengah,2021,2023,39.54,35.31,38.54717264328024,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Nabire | Papua Tengah,Papua Tengah,2021,2023,41.23,39.49,40.67776965481231,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Paniai | Papua Tengah,Papua Tengah,2021,2023,43.91,39.74,42.6585949704284,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Puncak | Papua Tengah,Papua Tengah,2021,2023,40.46,39.69,39.69798920456095,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Puncak Jaya | Papua Tengah,Papua Tengah,2021,2023,39.87,36.97,38.785890229133855,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Jayawijaya | Papua Pegunungan,Papua Pegunungan,2021,2023,43.16,40.74,42.14681415920921,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Lanny Jaya | Papua Pegunungan,Papua Pegunungan,2021,2023,44.64,40.9,43.10965524506825,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Mamberamo Tengah | Papua Pegunungan,Papua Pegunungan,2021,2023,44.39,42.75,43.12808007304345,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Nduga | Papua Pegunungan,Papua Pegunungan,2021,2023,40.57,38.75,39.9615715973015,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Pegunungan Bintang | Papua Pegunungan,Papua Pegunungan,2021,2023,42.86,37.92,42.24882939885919,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tolikara | Papua Pegunungan,Papua Pegunungan,2021,2023,41.58,38.36,41.44245597800273,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Yahukimo | Papua Pegunungan,Papua Pegunungan,2021,2023,42.36,41.6,41.92614779701678,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Yalimo | Papua Pegunungan,Papua Pegunungan,2021,2023,44.24,41.16,43.92092529841115,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Maybrat | Papua Barat Daya,Papua Barat Daya,2021,2023,39.04,35.86,38.03345994901524,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Raja Ampat | Papua Barat Daya,Papua Barat Daya,2021,2023,36.35,34.94,36.267932644899155,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sorong | Papua Barat Daya,Papua Barat Daya,2021,2023,41.79,37.74,40.816874243328904,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Sorong Selatan | Papua Barat Daya,Papua Barat Daya,2021,2023,38.22,37.06,37.514711912994585,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kabupaten Tambrauw | Papua Barat Daya,Papua Barat Daya,2021,2023,37.24,35.79,35.93381192410701,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Kota Sorong | Papua Barat Daya,Papua Barat Daya,2021,2023,38.12,33.17,36.86212084490794,Hasil eksperimen pada data simulasi; bukan kondisi aktual

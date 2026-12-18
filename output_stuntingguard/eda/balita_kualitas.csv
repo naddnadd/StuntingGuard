@@ -1,0 +1,5 @@
+,tipe,missing,missing_%,n_unik
+umur,int64,0,0.0,61
+jk,object,0,0.0,2
+tb,float64,0,0.0,6800
+status,object,0,0.0,4

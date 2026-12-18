@@ -1,0 +1,27 @@
+ambang_%,skenario,model,prevalensi_aktual,accuracy,sensitivity,specificity,ppv,npv,kappa,auc,status_data
+30,dengan stunting_t,Baseline persistensi,0.2821,0.8346,1.0,0.7696,0.6304,1.0,0.6534,0.9889,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+20,dengan stunting_t,Baseline persistensi,0.9494,0.9825,1.0,0.6538,0.9819,1.0,0.782,0.9985,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+30,dengan stunting_t,Ridge,0.2821,0.8735,1.0,0.8238,0.6905,1.0,0.7252,0.9906,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+20,dengan stunting_t,Ridge,0.9494,0.9805,1.0,0.6154,0.9799,1.0,0.7524,0.9986,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+30,dengan stunting_t,KNN,0.2821,0.8327,1.0,0.7669,0.6277,1.0,0.6499,0.9885,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+20,dengan stunting_t,KNN,0.9494,0.9728,1.0,0.4615,0.9721,1.0,0.6194,0.9965,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+30,dengan stunting_t,MLP,0.2821,0.856,1.0,0.7995,0.6621,1.0,0.6922,0.9885,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+20,dengan stunting_t,MLP,0.9494,0.9825,1.0,0.6538,0.9819,1.0,0.782,0.9983,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+30,dengan stunting_t,Random Forest,0.2821,0.8658,0.9931,0.8157,0.6792,0.9967,0.7093,0.991,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+20,dengan stunting_t,Random Forest,0.9494,0.9825,1.0,0.6538,0.9819,1.0,0.782,0.998,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+30,dengan stunting_t,XGBoost,0.2821,0.8658,1.0,0.813,0.6776,1.0,0.7104,0.9898,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+20,dengan stunting_t,XGBoost,0.9494,0.9864,1.0,0.7308,0.9859,1.0,0.8375,0.9972,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+30,dengan stunting_t,Stacking,0.2821,0.8444,1.0,0.7832,0.6444,1.0,0.6709,0.9908,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+20,dengan stunting_t,Stacking,0.9494,0.9786,1.0,0.5769,0.978,1.0,0.7214,0.9982,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+30,tanpa stunting_t,Ridge,0.2821,0.8463,0.9862,0.7913,0.65,0.9932,0.672,0.9825,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+20,tanpa stunting_t,Ridge,0.9494,0.9825,1.0,0.6538,0.9819,1.0,0.782,0.9963,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+30,tanpa stunting_t,KNN,0.2821,0.8288,1.0,0.7615,0.6223,1.0,0.6431,0.9874,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+20,tanpa stunting_t,KNN,0.9494,0.9728,1.0,0.4615,0.9721,1.0,0.6194,0.9962,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+30,tanpa stunting_t,MLP,0.2821,0.8424,0.9931,0.7832,0.6429,0.9966,0.6661,0.9818,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+20,tanpa stunting_t,MLP,0.9494,0.9864,1.0,0.7308,0.9859,1.0,0.8375,0.9966,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+30,tanpa stunting_t,Random Forest,0.2821,0.8638,0.9931,0.813,0.6761,0.9967,0.7057,0.9883,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+20,tanpa stunting_t,Random Forest,0.9494,0.9805,1.0,0.6154,0.9799,1.0,0.7524,0.997,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+30,tanpa stunting_t,XGBoost,0.2821,0.856,0.9931,0.8022,0.6636,0.9966,0.6911,0.9886,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+20,tanpa stunting_t,XGBoost,0.9494,0.9883,1.0,0.7692,0.9879,1.0,0.8636,0.9985,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+30,tanpa stunting_t,Stacking,0.2821,0.8541,1.0,0.7967,0.6591,1.0,0.6886,0.9894,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+20,tanpa stunting_t,Stacking,0.9494,0.9883,1.0,0.7692,0.9879,1.0,0.8636,0.9977,Hasil eksperimen pada data simulasi; bukan kondisi aktual

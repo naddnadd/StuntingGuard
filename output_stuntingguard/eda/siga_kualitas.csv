@@ -1,0 +1,8 @@
+,tipe,missing,missing_%,n_unik
+pct_berisiko,float64,0,0.0,145
+pct_air_tdk_layak,float64,0,0.0,144
+pct_jamban_tdk_layak,float64,0,0.0,140
+pct_pus_4terlalu,float64,0,0.0,143
+pct_pus_bukan_kb_modern,float64,0,0.0,144
+provinsi_key,object,0,0.0,38
+tahun,int64,0,0.0,4

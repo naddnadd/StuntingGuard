@@ -1,0 +1,6 @@
+kolom,n,n_outlier,outlier_%,n_ekstrem,skewness,min,maks
+pct_air_tdk_layak,146,14,9.589,7,2.7088,0.06,68.96
+pct_pus_bukan_kb_modern,146,14,9.589,5,1.5472,22.5,95.13
+pct_berisiko,146,11,7.5342,3,1.2503,12.13,92.06
+pct_jamban_tdk_layak,146,10,6.8493,6,2.2174,1.38,70.51
+pct_pus_4terlalu,146,1,0.6849,0,0.1901,29.97,59.1

@@ -1,0 +1,25 @@
+model,kelas,auc,sensitivity,specificity,ppv,n_aktual,status_data
+Logistic Regression,severely stunted,0.9961,0.9356,0.9834,0.918,1304,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Logistic Regression,stunted,0.982,0.7848,0.975,0.7984,883,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Logistic Regression,normal,0.9931,0.9603,0.9509,0.9591,4303,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Logistic Regression,tinggi,0.9972,0.9326,0.9878,0.9428,1395,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+KNN,severely stunted,1.0,0.9862,0.9985,0.9923,1304,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+KNN,stunted,0.9997,0.9762,0.9956,0.9653,883,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+KNN,normal,0.9999,0.9937,0.9933,0.9944,4303,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+KNN,tinggi,1.0,0.9907,0.9978,0.99,1395,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Random Forest,severely stunted,0.9998,0.9831,0.9976,0.9877,1304,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Random Forest,stunted,0.999,0.9649,0.9937,0.9509,883,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Random Forest,normal,0.9997,0.9921,0.9922,0.9935,4303,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Random Forest,tinggi,0.9999,0.9907,0.9982,0.9914,1395,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+XGBoost,severely stunted,0.9999,0.9862,0.9979,0.9892,1304,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+XGBoost,stunted,0.9992,0.9706,0.994,0.9533,883,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+XGBoost,normal,0.9998,0.9919,0.9922,0.9935,4303,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+XGBoost,tinggi,0.9999,0.9885,0.9983,0.9921,1395,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+MLP,severely stunted,0.9998,0.9839,0.9977,0.9884,1304,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+MLP,stunted,0.9991,0.9649,0.993,0.9456,883,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+MLP,normal,0.9996,0.9881,0.9897,0.9914,4303,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+MLP,tinggi,0.9999,0.9849,0.9965,0.9835,1395,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Stacking,severely stunted,1.0,0.9893,0.9989,0.9946,1304,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Stacking,stunted,0.9997,0.9864,0.9954,0.9646,883,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Stacking,normal,0.9999,0.9935,0.9958,0.9965,4303,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Stacking,tinggi,1.0,0.9928,0.9985,0.9928,1395,Hasil eksperimen pada data simulasi; bukan kondisi aktual

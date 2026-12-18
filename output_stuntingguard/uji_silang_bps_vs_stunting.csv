@@ -1,0 +1,11 @@
+indikator_bps,n_provinsi,spearman_vs_stunting,p,status_data
+ipm,38,-0.853813327497538,9.52321205245943e-12,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+miskin_prov,38,0.7638691322901849,2.4158714571001304e-08,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+listrik,34,-0.6560685495697538,2.524911621475472e-05,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+lama_sekolah,38,-0.6491957544589123,1.0373669199106142e-05,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+ikp,38,-0.6007555695895676,6.665686690590059e-05,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+pengeluaran_makanan,34,-0.467379679144385,0.005320190967403525,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+air_layak,34,-0.4169595110771582,0.014158188110585527,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+undernourish,34,0.38792971734148196,0.02339082361337229,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+pdrb_prov,38,-0.3299048035890141,0.04309792329624299,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+aps_16_18,38,-0.31433738660317995,0.05460431018195052,Hasil eksperimen pada data simulasi; bukan kondisi aktual

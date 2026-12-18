@@ -1,0 +1,32 @@
+,mean_abs_shap,kelompok,status_data
+akb,1.7428674,Indikator hasil kesehatan,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+gizi_buruk,1.0594693,Indikator hasil kesehatan,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+anemia,0.9276228,Layanan & perilaku ibu-anak,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+bblr,0.49071258,Indikator hasil kesehatan,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+hipertensi,0.49027994,Penyakit tidak menular,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+obesitas,0.43566668,Penyakit tidak menular,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+aki,0.21119459,Indikator hasil kesehatan,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+kb_aktif,0.17103727,Layanan & perilaku ibu-anak,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+kepadatan,0.16931666,Sosial-ekonomi & akses,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+pulau_Kalimantan,0.14699656,Wilayah / jarak tahun,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+pulau_Sumatera,0.14100006,Wilayah / jarak tahun,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+anc_k1,0.1400715,Layanan & perilaku ibu-anak,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+pulau_Sulawesi,0.1251081,Wilayah / jarak tahun,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+tfr,0.123792335,Layanan & perilaku ibu-anak,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+pulau_Jawa,0.11201105,Wilayah / jarak tahun,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+gap,0.08290962,Wilayah / jarak tahun,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+nikah_dini,0.07777274,Layanan & perilaku ibu-anak,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+persalinan_nakes,0.06500309,Layanan & perilaku ibu-anak,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+alkohol,0.058286697,Layanan & perilaku ibu-anak,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+pdrb,0.05466751,Sosial-ekonomi & akses,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+pulau_Maluku & Papua,0.05181574,Wilayah / jarak tahun,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+k4,0.05023127,Layanan & perilaku ibu-anak,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+faskes_rs,0.045430955,Sosial-ekonomi & akses,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+bpjs,0.039897367,Sosial-ekonomi & akses,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+miskin,0.03649158,Sosial-ekonomi & akses,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+merokok,0.036171757,Layanan & perilaku ibu-anak,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+pulau_Bali & Nusa Tenggara,0.03147014,Wilayah / jarak tahun,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+bed_rs,0.030015292,Sosial-ekonomi & akses,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+imunisasi,0.020166935,Layanan & perilaku ibu-anak,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+tipe_Kabupaten,0.0,Wilayah / jarak tahun,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+tipe_Kota,0.0,Wilayah / jarak tahun,Hasil eksperimen pada data simulasi; bukan kondisi aktual

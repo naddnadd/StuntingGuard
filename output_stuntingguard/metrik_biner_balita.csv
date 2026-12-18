@@ -1,0 +1,7 @@
+,prevalensi_aktual,accuracy,sensitivity,specificity,ppv,npv,kappa,auc,auc_ovr_makro_4kelas,status_data
+Logistic Regression,0.2774,0.9779,0.9625,0.9839,0.9581,0.9856,0.945,0.9978,0.9921,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+KNN,0.2774,0.997,0.995,0.9977,0.9941,0.9981,0.9924,1.0,0.9999,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Random Forest,0.2774,0.9953,0.9931,0.9961,0.99,0.9974,0.9883,0.9999,0.9996,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+XGBoost,0.2774,0.9954,0.9945,0.9958,0.9891,0.9979,0.9886,0.9999,0.9997,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+MLP,0.2774,0.9944,0.9927,0.9951,0.9873,0.9972,0.9861,0.9999,0.9996,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Stacking,0.2774,0.9971,0.9977,0.9968,0.9918,0.9991,0.9927,1.0,0.9999,Hasil eksperimen pada data simulasi; bukan kondisi aktual

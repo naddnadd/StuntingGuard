@@ -1,0 +1,5 @@
+model,MAE_valid_bawaan,MAE_valid_terbaik_grid,penurunan_relatif,dipakai,parameter_terbaik,status_data
+KNN,1.2906,1.2541,0.0282,tidak (tetap bawaan),"{'n_neighbors': 5, 'weights': 'distance'}",Hasil eksperimen pada data simulasi; bukan kondisi aktual
+MLP,1.0442,0.9416,0.0983,ya,"{'alpha': 0.1, 'hidden_layer_sizes': (32,)}",Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Random Forest,0.9576,0.9518,0.006,tidak (tetap bawaan),"{'max_features': 0.33, 'min_samples_leaf': 1}",Hasil eksperimen pada data simulasi; bukan kondisi aktual
+XGBoost,0.9734,0.9595,0.0143,tidak (tetap bawaan),"{'learning_rate': 0.05, 'max_depth': 2, 'n_estimators': 400}",Hasil eksperimen pada data simulasi; bukan kondisi aktual

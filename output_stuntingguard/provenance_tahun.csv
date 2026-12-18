@@ -1,0 +1,8 @@
+komponen,sumber,tahun data,dipakai di,status_data
+Model B: latih,kesehatan kab/kota,fitur dan target 2015-2021,ML,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Model B: uji (backtest),kesehatan kab/kota,"fitur 2021, target 2023",ML,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Model B: simulasi proyeksi,kesehatan kab/kota,fitur 2023 -> target 2025 (tanpa SIGA/BPS),ML,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+AHP: indikator kab/kota,kesehatan kab/kota,2023 (data terbaru yang tersedia),"AHP, peta",Hasil eksperimen pada data simulasi; bukan kondisi aktual
+AHP: indikator provinsi,SIGA BKKBN,2025 (tersedia 2022-2025),"AHP, peta",Hasil eksperimen pada data simulasi; bukan kondisi aktual
+AHP: indikator provinsi,BPS,2025 (tersedia 2021-2025),"AHP, peta",Hasil eksperimen pada data simulasi; bukan kondisi aktual
+AHP: beban stunting,simulasi proyeksi model B,2025,"AHP, peta",Hasil eksperimen pada data simulasi; bukan kondisi aktual

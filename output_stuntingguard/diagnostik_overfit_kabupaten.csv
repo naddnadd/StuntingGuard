@@ -1,0 +1,11 @@
+skenario,model,MAE_latih,MAE_valid_rata2,MAE_uji_2023,rasio_uji_per_latih,R2_latih,R2_uji_2023,status_data
+dengan stunting_t,Ridge,0.7543,0.837,1.6039,2.1263,0.9767,0.8905,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+dengan stunting_t,KNN,0.0,1.2905,2.1969,,1.0,0.8053,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+dengan stunting_t,MLP,0.6528,0.942,1.7761,2.721,0.9824,0.866,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+dengan stunting_t,Random Forest,0.3908,0.958,1.5194,3.8883,0.9935,0.9007,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+dengan stunting_t,XGBoost,0.5039,0.973,1.6994,3.3725,0.9897,0.8786,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+tanpa stunting_t,Ridge,1.0245,1.096,1.9049,1.8594,0.9575,0.8444,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+tanpa stunting_t,KNN,0.0,1.343,2.243,,1.0,0.7954,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+tanpa stunting_t,MLP,0.6726,1.196,1.9934,2.9638,0.9811,0.8363,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+tanpa stunting_t,Random Forest,0.4794,1.1635,1.8795,3.9204,0.9901,0.8545,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+tanpa stunting_t,XGBoost,0.6196,1.118,1.9542,3.154,0.9841,0.8436,Hasil eksperimen pada data simulasi; bukan kondisi aktual

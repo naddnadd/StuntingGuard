@@ -1,0 +1,6 @@
+model,cv_macroF1_bawaan,cv_macroF1_terbaik_grid,std_fold,kenaikan,dipakai,parameter_terbaik,status_data
+Logistic Regression,0.8938,0.8943,0.004,0.0005,tidak (tetap bawaan),{'C': 10},Hasil eksperimen pada data simulasi; bukan kondisi aktual
+KNN,0.9802,0.9847,0.0022,0.0044,ya,"{'n_neighbors': 5, 'weights': 'distance'}",Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Random Forest,0.976,0.9797,0.0035,0.0037,ya,"{'max_depth': None, 'min_samples_leaf': 1}",Hasil eksperimen pada data simulasi; bukan kondisi aktual
+XGBoost,0.9784,0.981,0.0028,0.0027,ya,"{'learning_rate': 0.1, 'max_depth': 8}",Hasil eksperimen pada data simulasi; bukan kondisi aktual
+MLP,0.9697,0.977,0.0033,0.0073,ya,"{'alpha': 0.01, 'hidden_layer_sizes': (128, 64)}",Hasil eksperimen pada data simulasi; bukan kondisi aktual

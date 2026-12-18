@@ -1,0 +1,8 @@
+,accuracy,macroF1,kappa,status_data
+Aturan WHO (tanpa pelatihan),0.9968,0.9955,0.995,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Logistic Regression,0.9316,0.9039,0.8916,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+KNN,0.99,0.9861,0.9841,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Random Forest,0.9873,0.9818,0.9799,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+XGBoost,0.988,0.9831,0.9809,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+MLP,0.9843,0.9788,0.9751,Hasil eksperimen pada data simulasi; bukan kondisi aktual
+Stacking,0.9919,0.9888,0.9872,Hasil eksperimen pada data simulasi; bukan kondisi aktual
